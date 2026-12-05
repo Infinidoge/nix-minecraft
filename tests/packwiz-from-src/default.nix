@@ -19,6 +19,7 @@ stdenvNoCC.mkDerivation {
     set -euo pipefail
     test -f ${pack}/pack.toml
     test -f '${pack}/mods/lithium-fabric-0.16.2+mc1.21.5.jar'
+    test ! -d '${pack}/etc'
   '';
   installPhase = "mkdir $out";
 }
