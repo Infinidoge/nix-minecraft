@@ -2763,6 +2763,11 @@
       "url": "https://fill-data.papermc.io/v1/objects/59c2e8941d008ab43e3974a02fd7f0ec69cb0d5fd1953ce3934faaecce84b7e1/velocity-4.3.2-SNAPSHOT-53.jar",
       "sha256": "59c2e8941d008ab43e3974a02fd7f0ec69cb0d5fd1953ce3934faaecce84b7e1",
       "channel": "BETA"
+    },
+    "54": {
+      "url": "https://fill-data.papermc.io/v1/objects/d6d54f838b19066b5093e001cd35f278041487e8e9a637f71cc518df0f28bd94/velocity-4.3.2-SNAPSHOT-54.jar",
+      "sha256": "d6d54f838b19066b5093e001cd35f278041487e8e9a637f71cc518df0f28bd94",
+      "channel": "BETA"
     }
   }
 }
