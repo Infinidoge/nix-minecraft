@@ -4113,1938 +4113,1945 @@
     "sha1": "008996e2d1e0d49d7f1b477f69106a6d23c5c103",
     "version": "22w42a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/b1697163ca89f265e0396db05c42f8ce73249cf9/22w42a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a59f3d1736b06f791c016f9846efa53c3fdcef77/22w42a.json"
   },
   "22w43a": {
     "url": "https://piston-data.mojang.com/v1/objects/6718a5ac0b073644dbdfbd25f8218c68a1b390db/server.jar",
     "sha1": "6718a5ac0b073644dbdfbd25f8218c68a1b390db",
     "version": "22w43a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f13dbe577973a8cddae175ed25f7c4f15521e20b/22w43a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/69b73b8999826ac9396938b40f4a711e64fc4010/22w43a.json"
   },
   "22w44a": {
     "url": "https://piston-data.mojang.com/v1/objects/ed050b461b7dd347f383176ef03a71bacb844e69/server.jar",
     "sha1": "ed050b461b7dd347f383176ef03a71bacb844e69",
     "version": "22w44a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/b7c32f470e1013ed006cbb070b15a04ed4dd2848/22w44a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f8066a45e95c9683b66896b7f66afe1da06b46e9/22w44a.json"
   },
   "22w45a": {
     "url": "https://piston-data.mojang.com/v1/objects/d98f05500b14a8884b85e71be9fa1ef0d261029a/server.jar",
     "sha1": "d98f05500b14a8884b85e71be9fa1ef0d261029a",
     "version": "22w45a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/964a9e24bfd55ae499425d2a146eba3d3e247374/22w45a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/bef981337f568e6968fb82ce773864b99fc70447/22w45a.json"
   },
   "22w46a": {
     "url": "https://piston-data.mojang.com/v1/objects/302ae4acba96e733fdbe144ebe2ba575b2bbf969/server.jar",
     "sha1": "302ae4acba96e733fdbe144ebe2ba575b2bbf969",
     "version": "22w46a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/2171a3bb8f68c0dd007064b0d9d005a4fc01a134/22w46a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/dbbcd4afe9560121fd5dfac227f8ebffb347b715/22w46a.json"
   },
   "1.19.3-pre2": {
     "url": "https://piston-data.mojang.com/v1/objects/f8a18aa1e7b658de909470f69553c53d8662dfbe/server.jar",
     "sha1": "f8a18aa1e7b658de909470f69553c53d8662dfbe",
     "version": "1.19.3-pre2",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/29479b9b35746f9d4d70b663e74edb328bc1b746/1.19.3-pre2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f0de295bd2725bd53e18e3e3e5788d40c5655175/1.19.3-pre2.json"
   },
   "1.19.3-pre1": {
     "url": "https://piston-data.mojang.com/v1/objects/046fee78cd174105cb9b958a8459c0405ab19959/server.jar",
     "sha1": "046fee78cd174105cb9b958a8459c0405ab19959",
     "version": "1.19.3-pre1",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f8565860a0c303b2d2cecab5f9d33b346fe899ed/1.19.3-pre1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/d83b9d66d6ed03d085d228379c5b86e95f6aedea/1.19.3-pre1.json"
   },
   "1.19.3-rc2": {
     "url": "https://piston-data.mojang.com/v1/objects/138c813e22102e1a82a1be7b76080f40235183fe/server.jar",
     "sha1": "138c813e22102e1a82a1be7b76080f40235183fe",
     "version": "1.19.3-rc2",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/94074263a9c49ecde6b4b8d089d32f056c45d9cd/1.19.3-rc2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/8d501149d63c4419d2730d77a80f8214996fe746/1.19.3-rc2.json"
   },
   "1.19.3-rc1": {
     "url": "https://piston-data.mojang.com/v1/objects/0c713920eff7358cb01c56979e8d732943bb893b/server.jar",
     "sha1": "0c713920eff7358cb01c56979e8d732943bb893b",
     "version": "1.19.3-rc1",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/412cecc520953d5d1b43ddec03c99d2d9dceb212/1.19.3-rc1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/754e5da70b6568d13811caf2cb8d8d891787780c/1.19.3-rc1.json"
   },
   "1.19.3-pre3": {
     "url": "https://piston-data.mojang.com/v1/objects/323175facb90c05b07dff84b4cff39fd9cab138a/server.jar",
     "sha1": "323175facb90c05b07dff84b4cff39fd9cab138a",
     "version": "1.19.3-pre3",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/63104507664b664f49451fd6fca619df46e49fba/1.19.3-pre3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/2db1663d75656e6b3aa03f98e4ffa3864a4e0fd6/1.19.3-pre3.json"
   },
   "1.19.3": {
     "url": "https://piston-data.mojang.com/v1/objects/c9df48efed58511cdd0213c56b9013a7b5c9ac1f/server.jar",
     "sha1": "c9df48efed58511cdd0213c56b9013a7b5c9ac1f",
     "version": "1.19.3",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/57fdba46407cc54437ab1c9a770d236068683e6d/1.19.3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/4a9373b42acbf4d839595cc4df4272e2382bc3bb/1.19.3.json"
   },
   "1.19.3-rc3": {
     "url": "https://piston-data.mojang.com/v1/objects/5f459ba58558d797229c819c0314bec84e774ecb/server.jar",
     "sha1": "5f459ba58558d797229c819c0314bec84e774ecb",
     "version": "1.19.3-rc3",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a55b0015c5b3400fcbdd123cfedebfadeee81081/1.19.3-rc3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/68fe12a1fb8189e5acad21dcfcad74abc2510e4c/1.19.3-rc3.json"
   },
   "23w03a": {
     "url": "https://piston-data.mojang.com/v1/objects/b033d57035b293a9eda548db0615c1c89c21ea28/server.jar",
     "sha1": "b033d57035b293a9eda548db0615c1c89c21ea28",
     "version": "23w03a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/b2ec9a9fc7e8cf66fc6d1b1c940cf280fb663c17/23w03a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/5458bfe447437781d315d7b2834524dc2bb0645f/23w03a.json"
   },
   "23w04a": {
     "url": "https://piston-data.mojang.com/v1/objects/2f31a8584ec1e70abd2d8b22d976feb52a6a3e31/server.jar",
     "sha1": "2f31a8584ec1e70abd2d8b22d976feb52a6a3e31",
     "version": "23w04a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/bd6f2dc715a96693f62e1d95da7a698bd2cce6ba/23w04a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/fe39f4635c74230dc1f323b52c1f4b14cbbded7b/23w04a.json"
   },
   "23w05a": {
     "url": "https://piston-data.mojang.com/v1/objects/98cfa3f8f9aef61e1298c9cfd62f6eeaf8abe206/server.jar",
     "sha1": "98cfa3f8f9aef61e1298c9cfd62f6eeaf8abe206",
     "version": "23w05a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/03f45b3fa368d4857668f706b21d0488acf6b86f/23w05a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/2fcc97d1c1e2db25acc61410c9a7480bbd81565e/23w05a.json"
   },
   "23w06a": {
     "url": "https://piston-data.mojang.com/v1/objects/daaed1fac98d17bd76f8fd43268f1c1b97230b59/server.jar",
     "sha1": "daaed1fac98d17bd76f8fd43268f1c1b97230b59",
     "version": "23w06a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/c04f6932caeb793eb249177d91524c23b5098d64/23w06a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f2d1ad1a92a4f283bdc79d4a71415ea316029618/23w06a.json"
   },
   "23w07a": {
     "url": "https://piston-data.mojang.com/v1/objects/b919e6e1683a4b6f37f2717c7841e88e306bdc94/server.jar",
     "sha1": "b919e6e1683a4b6f37f2717c7841e88e306bdc94",
     "version": "23w07a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/c3a540713cafbd4ec75d020aab0cb4d24f062116/23w07a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/37ef711bea2e04e5f0d1392e3f07a80e28de5c82/23w07a.json"
   },
   "1.19.4-pre1": {
     "url": "https://piston-data.mojang.com/v1/objects/0bc471b96bb0edbc2f03e6cdc3ad981f7a4f5f8a/server.jar",
     "sha1": "0bc471b96bb0edbc2f03e6cdc3ad981f7a4f5f8a",
     "version": "1.19.4-pre1",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a73d79e11465fbf869668008a971c97686c061bd/1.19.4-pre1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/e99b8dc9dd91a818e23360293fc1592e2f4d350e/1.19.4-pre1.json"
   },
   "1.19.4-pre2": {
     "url": "https://piston-data.mojang.com/v1/objects/d0b48d637834e879c16de26ffc11226d2d8e6772/server.jar",
     "sha1": "d0b48d637834e879c16de26ffc11226d2d8e6772",
     "version": "1.19.4-pre2",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/e59dd73125fb251c824dc94963132f29e25231df/1.19.4-pre2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/6b5c1c0b9f182872984542389ad9332b3f05ae88/1.19.4-pre2.json"
   },
   "1.19.4-pre3": {
     "url": "https://piston-data.mojang.com/v1/objects/cedc29f7e4927bfe58c96e67495a73c7333c75cd/server.jar",
     "sha1": "cedc29f7e4927bfe58c96e67495a73c7333c75cd",
     "version": "1.19.4-pre3",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/185da7d28bd10b783df85532064f3313985f9e31/1.19.4-pre3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/e841dfcc4b5eed9cb71a21f64b87d0a5380fc082/1.19.4-pre3.json"
   },
   "1.19.4-pre4": {
     "url": "https://piston-data.mojang.com/v1/objects/711aa1f63c20650789e9740d66ff55c3e8e4f2ae/server.jar",
     "sha1": "711aa1f63c20650789e9740d66ff55c3e8e4f2ae",
     "version": "1.19.4-pre4",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/8c981bbd74a0042bbf4c8273734b8535b08d75c9/1.19.4-pre4.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/89c5439ea1dff3cc146674b2d56a152479071ca9/1.19.4-pre4.json"
   },
   "1.19.4-rc1": {
     "url": "https://piston-data.mojang.com/v1/objects/c41c9653dc18634f52c010040177deabf9a878f2/server.jar",
     "sha1": "c41c9653dc18634f52c010040177deabf9a878f2",
     "version": "1.19.4-rc1",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/4bd1fd75b14f0088b819972e534206040d8e8ae0/1.19.4-rc1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/d3dfffa8022f6c786e7cc7d6fe7923422b505a61/1.19.4-rc1.json"
   },
   "1.19.4-rc2": {
     "url": "https://piston-data.mojang.com/v1/objects/8abd7d9568385ade54cdd8bf77306e637482711b/server.jar",
     "sha1": "8abd7d9568385ade54cdd8bf77306e637482711b",
     "version": "1.19.4-rc2",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/89aa77666998292eb2edbf82b9cbf1b34a3dc66a/1.19.4-rc2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a0ff62cbc78e7f50a4a525a51dfdc55e9825e9f3/1.19.4-rc2.json"
   },
   "1.19.4-rc3": {
     "url": "https://piston-data.mojang.com/v1/objects/905778cc578c5a1757a9358a3feb5c19a0178fec/server.jar",
     "sha1": "905778cc578c5a1757a9358a3feb5c19a0178fec",
     "version": "1.19.4-rc3",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/84a35247791436ebe630576e49f681158049a5db/1.19.4-rc3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/d1e50adfefca2eb3af0bbba21c4cd0dfaf5a1796/1.19.4-rc3.json"
   },
   "1.19.4": {
     "url": "https://piston-data.mojang.com/v1/objects/8f3112a1049751cc472ec13e397eade5336ca7ae/server.jar",
     "sha1": "8f3112a1049751cc472ec13e397eade5336ca7ae",
     "version": "1.19.4",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/fcca4aeb64ad64d831305bd56250c160c3fb8696/1.19.4.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/d6fef583984b840e77e4fae13db842a9a650b10d/1.19.4.json"
   },
   "23w12a": {
     "url": "https://piston-data.mojang.com/v1/objects/92fdef90109e534d47e378124ab86e2d6d7b3a42/server.jar",
     "sha1": "92fdef90109e534d47e378124ab86e2d6d7b3a42",
     "version": "23w12a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/113c98e7914addc00076a0b1cfdc0f7bc045d438/23w12a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/c41f1de70f502e3bc290aa5027fda59a8e1ab092/23w12a.json"
   },
   "23w13a": {
     "url": "https://piston-data.mojang.com/v1/objects/701767d4d07aad992e3e2875ae5d1485cebf66e0/server.jar",
     "sha1": "701767d4d07aad992e3e2875ae5d1485cebf66e0",
     "version": "23w13a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/5f9cd2181b6ac9b5ffd6c5e0c71a379cbc04f66b/23w13a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/da30a1e45ff30abdfd9be1043644e0eceac56590/23w13a.json"
   },
   "23w13a_or_b": {
     "url": "https://piston-data.mojang.com/v1/objects/6241fc14ce7a659f371683a72aa24c155f60cce1/server.jar",
     "sha1": "6241fc14ce7a659f371683a72aa24c155f60cce1",
     "version": "23w13a_or_b",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/cf7ef81fa526806b0cffddb1e96747e8be1d19f2/23w13a_or_b.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/bb1a53991e926c0ce7d562fe2a7e4bc57a89072b/23w13a_or_b.json"
   },
   "23w14a": {
     "url": "https://piston-data.mojang.com/v1/objects/cb67d34c44013759bca77085ae42e3a7b37f265d/server.jar",
     "sha1": "cb67d34c44013759bca77085ae42e3a7b37f265d",
     "version": "23w14a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/0a9e4d8de1b02742fea07a8a7a6cbbdb325b9b17/23w14a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/7416a9b8ff05f441f2d5dd3bff94013ad135bc69/23w14a.json"
   },
   "23w16a": {
     "url": "https://piston-data.mojang.com/v1/objects/4a8487f877eb4f3506978fb85faf41a08b570398/server.jar",
     "sha1": "4a8487f877eb4f3506978fb85faf41a08b570398",
     "version": "23w16a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/89ea226ae7c5a568fcd2a5d133d5603b2c823c5c/23w16a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/4a20a039e9e22c432faa0cf603056de8ac335aad/23w16a.json"
   },
   "23w17a": {
     "url": "https://piston-data.mojang.com/v1/objects/96e1b9db0f3d90309db34e8ce4fd39b52f6ddaa0/server.jar",
     "sha1": "96e1b9db0f3d90309db34e8ce4fd39b52f6ddaa0",
     "version": "23w17a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/786975289789c7d4e64650406a108079559f828d/23w17a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/973d62844517b2b3574e1a103259cf1707918dfe/23w17a.json"
   },
   "23w18a": {
     "url": "https://piston-data.mojang.com/v1/objects/240177c763b6009ea81aaf0ef14a73822320856d/server.jar",
     "sha1": "240177c763b6009ea81aaf0ef14a73822320856d",
     "version": "23w18a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/56476c7255174f734abb0cbfbd0e3a34673b515c/23w18a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/ade4a9db5e050d00a9f58c5dce8c33b178b0eeec/23w18a.json"
   },
   "1.20-pre1": {
     "url": "https://piston-data.mojang.com/v1/objects/95ac4bf3d2f4ae57687493f5232d3f58334b85d2/server.jar",
     "sha1": "95ac4bf3d2f4ae57687493f5232d3f58334b85d2",
     "version": "1.20-pre1",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/8bd8cc264e68d0beb5156dced5f726c2602c3a88/1.20-pre1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/97cd0bdaef7e3fb25b348ac29c23057c66abd361/1.20-pre1.json"
   },
   "1.20-pre2": {
     "url": "https://piston-data.mojang.com/v1/objects/fce02f0ed50b4722f8ec58acef06275b91cde08d/server.jar",
     "sha1": "fce02f0ed50b4722f8ec58acef06275b91cde08d",
     "version": "1.20-pre2",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/acd6f596077f94779e75662fcd708a1690956b10/1.20-pre2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/5e3d038f441a041f07b9245c81aae8335ba32357/1.20-pre2.json"
   },
   "1.20-pre4": {
     "url": "https://piston-data.mojang.com/v1/objects/04b889e29aeffc23d2a3ebdd7e728184d9441e02/server.jar",
     "sha1": "04b889e29aeffc23d2a3ebdd7e728184d9441e02",
     "version": "1.20-pre4",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/bafa318f7a37a05121c5eb5155b75c5942bf419d/1.20-pre4.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/ccf527ecd90251dba1681a5af341f4fe41d78772/1.20-pre4.json"
   },
   "1.20-pre3": {
     "url": "https://piston-data.mojang.com/v1/objects/6adffc7f05724f22b1644ecc191899e4beb33443/server.jar",
     "sha1": "6adffc7f05724f22b1644ecc191899e4beb33443",
     "version": "1.20-pre3",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a251319cb04e4f68e341038e374dd04b83fcc078/1.20-pre3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f0c9a1d6fb68c3270448bc5c87d3bd3c8e08550b/1.20-pre3.json"
   },
   "1.20-pre5": {
     "url": "https://piston-data.mojang.com/v1/objects/2b41aed1e7c7fecf11ca15bad03b0fa95eb4fbd9/server.jar",
     "sha1": "2b41aed1e7c7fecf11ca15bad03b0fa95eb4fbd9",
     "version": "1.20-pre5",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/1dcc4a62aae6983f9d3442d866f7cbee415fc32a/1.20-pre5.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/7880195f7005840b44bc64e6fd7f5d642523ccb9/1.20-pre5.json"
   },
   "1.20-pre6": {
     "url": "https://piston-data.mojang.com/v1/objects/c737b7411fc0b60426a9feca83d09d63f4a86f27/server.jar",
     "sha1": "c737b7411fc0b60426a9feca83d09d63f4a86f27",
     "version": "1.20-pre6",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/5e91777632c281fd4666a219b6e93727fe346e81/1.20-pre6.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/84229394f3dea23f2e99d8a452ea00ddb374f7f6/1.20-pre6.json"
   },
   "1.20-pre7": {
     "url": "https://piston-data.mojang.com/v1/objects/ed6ddd61aeb1f529ef626fae9bcb0a5f51491f71/server.jar",
     "sha1": "ed6ddd61aeb1f529ef626fae9bcb0a5f51491f71",
     "version": "1.20-pre7",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/91048d16907ea95734340edd3ae26407c31d4d8f/1.20-pre7.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/14aa658b8b52cafd0bf3a49f6f2c13adcdbc27b6/1.20-pre7.json"
   },
   "1.20-rc1": {
     "url": "https://piston-data.mojang.com/v1/objects/0d9315f92842e35fcb6fddb10db3a13675a1ad04/server.jar",
     "sha1": "0d9315f92842e35fcb6fddb10db3a13675a1ad04",
     "version": "1.20-rc1",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/44d56818cf53785c39fcad31fe8e802a7827e065/1.20-rc1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/c0c1c8bb36239e8436c2567213ece16ad6a20af7/1.20-rc1.json"
   },
   "1.20": {
     "url": "https://piston-data.mojang.com/v1/objects/15c777e2cfe0556eef19aab534b186c0c6f277e1/server.jar",
     "sha1": "15c777e2cfe0556eef19aab534b186c0c6f277e1",
     "version": "1.20",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/60378e9c5b1f8ebdf04836bf90aa463003fbb0c5/1.20.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/17be980ec4b67a29b91ad7bf7317fd348bf4c117/1.20.json"
   },
   "1.20.1-rc1": {
     "url": "https://piston-data.mojang.com/v1/objects/6890ac51068a05e3fcc4158478247e5a5e47bcac/server.jar",
     "sha1": "6890ac51068a05e3fcc4158478247e5a5e47bcac",
     "version": "1.20.1-rc1",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/806a5c0b57cf7b6f7b06bc68158217bc2e4574e8/1.20.1-rc1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/af8fa0ebc081293c73a23d10fc92c9fef5334009/1.20.1-rc1.json"
   },
   "1.20.1": {
     "url": "https://piston-data.mojang.com/v1/objects/84194a2f286ef7c14ed7ce0090dba59902951553/server.jar",
     "sha1": "84194a2f286ef7c14ed7ce0090dba59902951553",
     "version": "1.20.1",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/2a5ae2aba40fb5eaba6f00148809474a619b0b57/1.20.1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/da2429a8f122eb71e48cf7f70a996536fba55088/1.20.1.json"
   },
   "23w31a": {
     "url": "https://piston-data.mojang.com/v1/objects/11ef2ae139b0badda80a1ea07c2dd0cf9034a32f/server.jar",
     "sha1": "11ef2ae139b0badda80a1ea07c2dd0cf9034a32f",
     "version": "23w31a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f19912ae2f5af1586b01e1d75c444848326bb447/23w31a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f38a7bd1c6c8bf2294f830c9c65cdc9076e194d2/23w31a.json"
   },
   "23w32a": {
     "url": "https://piston-data.mojang.com/v1/objects/bfe1a408d8d809b206369fceab0e8a883226d0a6/server.jar",
     "sha1": "bfe1a408d8d809b206369fceab0e8a883226d0a6",
     "version": "23w32a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/606ca187e661d5907a95bbc1ca5e197bc9ca1cde/23w32a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/def28b6d0f467569cf7a7259f3b14c025e9d8446/23w32a.json"
   },
   "23w33a": {
     "url": "https://piston-data.mojang.com/v1/objects/0254dde460b23861840cff6e80fc7fdbbccad88e/server.jar",
     "sha1": "0254dde460b23861840cff6e80fc7fdbbccad88e",
     "version": "23w33a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/0da43d9758f5bec0d085538c9967c797e7f21dee/23w33a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/221c77768a2622a0c3ea5ea8445754cde1906e88/23w33a.json"
   },
   "23w35a": {
     "url": "https://piston-data.mojang.com/v1/objects/6a2ac9eecb377f4894b84de711973edc751d0607/server.jar",
     "sha1": "6a2ac9eecb377f4894b84de711973edc751d0607",
     "version": "23w35a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/cdef2b2998d575d7e1ba7b6ed0fc9b24e8089e0e/23w35a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/fead76bd7168cb452598c81ac6336f558435196c/23w35a.json"
   },
   "1.20.2-pre1": {
     "url": "https://piston-data.mojang.com/v1/objects/7fa1c9c59238ee98696da880d361d96c728dd9ea/server.jar",
     "sha1": "7fa1c9c59238ee98696da880d361d96c728dd9ea",
     "version": "1.20.2-pre1",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/19555b043bd71a31a0bc7caf014fd00c1e04bdf4/1.20.2-pre1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/213f7c2ce39fca10be2ec9a99365c88204c9c542/1.20.2-pre1.json"
   },
   "1.20.2-pre2": {
     "url": "https://piston-data.mojang.com/v1/objects/cf5d9b2461898afd589274349989be704084a8dd/server.jar",
     "sha1": "cf5d9b2461898afd589274349989be704084a8dd",
     "version": "1.20.2-pre2",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/6eb707641d4bc2e98513f24fb989cbc15b675596/1.20.2-pre2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/35dea1c64c7bc5c6d7f2b7622e51c7227d4da793/1.20.2-pre2.json"
   },
   "1.20.2-pre3": {
     "url": "https://piston-data.mojang.com/v1/objects/3d2eecdda5f6c7260d73aa5c2e5ce1a42e0f24e4/server.jar",
     "sha1": "3d2eecdda5f6c7260d73aa5c2e5ce1a42e0f24e4",
     "version": "1.20.2-pre3",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/e60ca212abc88455e3f44987580c9dbddac77559/1.20.2-pre3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/1d2e352c06884ef68858b0e334f528047f1753e4/1.20.2-pre3.json"
   },
   "1.20.2-pre4": {
     "url": "https://piston-data.mojang.com/v1/objects/9f1b8f9918d5d8d59781886f33e5b7b2053d0486/server.jar",
     "sha1": "9f1b8f9918d5d8d59781886f33e5b7b2053d0486",
     "version": "1.20.2-pre4",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/078e03b85f82175a401d69af41b113ffc6c31ae0/1.20.2-pre4.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/aacda71f4164507685c152aebe5ba0f36c262186/1.20.2-pre4.json"
   },
   "1.20.2-rc1": {
     "url": "https://piston-data.mojang.com/v1/objects/70dad7e61afc2e255e73842760ef9461a00c852d/server.jar",
     "sha1": "70dad7e61afc2e255e73842760ef9461a00c852d",
     "version": "1.20.2-rc1",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/d1b0ec5e3df337e03cf79bc2134eb6a702730214/1.20.2-rc1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a4c680efcedcc209de47f74b510050f35583a887/1.20.2-rc1.json"
   },
   "1.20.2-rc2": {
     "url": "https://piston-data.mojang.com/v1/objects/ef01ddc7ee3fd517f55f34259c411323673b6347/server.jar",
     "sha1": "ef01ddc7ee3fd517f55f34259c411323673b6347",
     "version": "1.20.2-rc2",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/bffd6cf5bfe784acf69859862d462a23ff431b00/1.20.2-rc2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/251b25c8266ec468bf3e3959fdb0559795280a1d/1.20.2-rc2.json"
   },
   "1.20.2": {
     "url": "https://piston-data.mojang.com/v1/objects/5b868151bd02b41319f54c8d4061b8cae84e665c/server.jar",
     "sha1": "5b868151bd02b41319f54c8d4061b8cae84e665c",
     "version": "1.20.2",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a6b6cbc8f43256be9285560371d493c64b4b0c4c/1.20.2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/4fef343524a8b6120fac46c841bbdb010bcb7074/1.20.2.json"
   },
   "23w40a": {
     "url": "https://piston-data.mojang.com/v1/objects/0f51a81705f4694b92f5273ffa2c52c45f27b7f8/server.jar",
     "sha1": "0f51a81705f4694b92f5273ffa2c52c45f27b7f8",
     "version": "23w40a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/59e9af87e4c3e88b65f798b335fedf08871ea396/23w40a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/64665bfd816dbb3211cce04d5c8e108dea31ddf7/23w40a.json"
   },
   "23w41a": {
     "url": "https://piston-data.mojang.com/v1/objects/e3e4c46324ac42b1789f7ff6e895ae3c843a9819/server.jar",
     "sha1": "e3e4c46324ac42b1789f7ff6e895ae3c843a9819",
     "version": "23w41a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/113857305aaccd6f6837c4e8341704bf98b8ab0b/23w41a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/b2503208a1eeddb9b89072f379072147dca4af50/23w41a.json"
   },
   "23w42a": {
     "url": "https://piston-data.mojang.com/v1/objects/b5f423ba1c4191d133c0284a2b1b36da46f8b5f8/server.jar",
     "sha1": "b5f423ba1c4191d133c0284a2b1b36da46f8b5f8",
     "version": "23w42a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/ca39a139d2d0c97ffacafff6fa1118dd485017ac/23w42a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/36dca102a1cefaf67b19a2a03299f49acc0d231a/23w42a.json"
   },
   "23w43a": {
     "url": "https://piston-data.mojang.com/v1/objects/135f89e56c2d83d9ef0f7915f0cdf1047737d51a/server.jar",
     "sha1": "135f89e56c2d83d9ef0f7915f0cdf1047737d51a",
     "version": "23w43a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a9fcb8325602fee2510cb504409d713c6db5e675/23w43a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/9f6f8da88140e69c27b21571a54fbf3295381ee9/23w43a.json"
   },
   "23w43b": {
     "url": "https://piston-data.mojang.com/v1/objects/e7f9a4ca5ad3cadee399aa90f1d37f3ee94f292c/server.jar",
     "sha1": "e7f9a4ca5ad3cadee399aa90f1d37f3ee94f292c",
     "version": "23w43b",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/4d8313733cece38f46f4228294f70e93b0ed4192/23w43b.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f393b70586122cbe77afa8b731149cdcf3b28585/23w43b.json"
   },
   "23w44a": {
     "url": "https://piston-data.mojang.com/v1/objects/009b4831cdda78d8f9b235265e45d0bf14a920da/server.jar",
     "sha1": "009b4831cdda78d8f9b235265e45d0bf14a920da",
     "version": "23w44a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/dc1b49975641beddfaa140a91f88c44f640e2109/23w44a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/86b7e3b5757957b211b630ccd3f8022311cafa3f/23w44a.json"
   },
   "23w45a": {
     "url": "https://piston-data.mojang.com/v1/objects/9c2b37701bf77ae22df4c32fd6dd1614049ce994/server.jar",
     "sha1": "9c2b37701bf77ae22df4c32fd6dd1614049ce994",
     "version": "23w45a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/fe7e9314ca2399fc7f92af7bf6f8b5d2b8821ca1/23w45a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/9bf839e852b9b228202a6e22cc1843ac9023898c/23w45a.json"
   },
   "23w46a": {
     "url": "https://piston-data.mojang.com/v1/objects/2f30bbf9229e2dcbaf148eb9750df1d19ffa6d19/server.jar",
     "sha1": "2f30bbf9229e2dcbaf148eb9750df1d19ffa6d19",
     "version": "23w46a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/41861429deb8c39fdb6e4eeace44da8cac84de94/23w46a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/5efbe0fb3e9111051146a6ad131e354d0943a267/23w46a.json"
   },
   "1.20.3-pre1": {
     "url": "https://piston-data.mojang.com/v1/objects/e5db7e4884f55c4dd986ca7200145759169e0045/server.jar",
     "sha1": "e5db7e4884f55c4dd986ca7200145759169e0045",
     "version": "1.20.3-pre1",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/45b226d99dd9caefcaf26705a4ec8fe978285464/1.20.3-pre1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/52b71708eba5972c3810b3f2d06e99774d8bbdab/1.20.3-pre1.json"
   },
   "1.20.3-pre2": {
     "url": "https://piston-data.mojang.com/v1/objects/5a76da0ae88eee28ab4c0fa2ffabb837a4572398/server.jar",
     "sha1": "5a76da0ae88eee28ab4c0fa2ffabb837a4572398",
     "version": "1.20.3-pre2",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/82ab090787ea1934f462d6ad6aeaf1e34c070f2a/1.20.3-pre2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/7567d33f7842269d9b475c35cdb2a6505498bb57/1.20.3-pre2.json"
   },
   "1.20.3-pre3": {
     "url": "https://piston-data.mojang.com/v1/objects/3802cf61288841f29f0af0d7c73ab58094be34cd/server.jar",
     "sha1": "3802cf61288841f29f0af0d7c73ab58094be34cd",
     "version": "1.20.3-pre3",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/dba10241f781c4633206d10b6f6fcc57fcb20537/1.20.3-pre3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/03878f915d23d271e5999603a558d12dddfee5c5/1.20.3-pre3.json"
   },
   "1.20.3-pre4": {
     "url": "https://piston-data.mojang.com/v1/objects/1567e8a24c547ac3a95ce41d24024a94e9c7299c/server.jar",
     "sha1": "1567e8a24c547ac3a95ce41d24024a94e9c7299c",
     "version": "1.20.3-pre4",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/d602c8a2ee9444621727ca48b274a4f73447bdfd/1.20.3-pre4.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f40274d6b9b23cc971e34d39bb14521b9396a7c3/1.20.3-pre4.json"
   },
   "1.20.3-rc1": {
     "url": "https://piston-data.mojang.com/v1/objects/64cab4e87f8c2cad74d8bfc23df2cd193b4a615e/server.jar",
     "sha1": "64cab4e87f8c2cad74d8bfc23df2cd193b4a615e",
     "version": "1.20.3-rc1",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/5e644a1a13212e04d0811e1a82b218d5453f2a87/1.20.3-rc1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/fce2dfe28bd0194070d8d263e4e2a0f7e46eb1ce/1.20.3-rc1.json"
   },
   "1.20.3": {
     "url": "https://piston-data.mojang.com/v1/objects/4fb536bfd4a83d61cdbaf684b8d311e66e7d4c49/server.jar",
     "sha1": "4fb536bfd4a83d61cdbaf684b8d311e66e7d4c49",
     "version": "1.20.3",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/417469cc968d4e7330f09a97efaf8ebe63f47655/1.20.3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f29d6d30ed72e39ada3d2fcde3c3ee61f0b42d23/1.20.3.json"
   },
   "1.20.4-rc1": {
     "url": "https://piston-data.mojang.com/v1/objects/589a0babd82ff5a086e4085aa8a1dc46fecc222d/server.jar",
     "sha1": "589a0babd82ff5a086e4085aa8a1dc46fecc222d",
     "version": "1.20.4-rc1",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a638fbc5543d8325adf904877dba12c654e5babb/1.20.4-rc1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/aa41765ab61670c3b510798f632b9a7712050a6d/1.20.4-rc1.json"
   },
   "1.20.4": {
     "url": "https://piston-data.mojang.com/v1/objects/8dd1a28015f51b1803213892b50b7b4fc76e594d/server.jar",
     "sha1": "8dd1a28015f51b1803213892b50b7b4fc76e594d",
     "version": "1.20.4",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/44965237b28bbd60dee3ce58742973fdb475be57/1.20.4.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/2a73e00c6b7ac239784f0c5c4a2450e5b47f916c/1.20.4.json"
   },
   "23w51b": {
     "url": "https://piston-data.mojang.com/v1/objects/d443ec98f3f3ee2dc92e0788d6d83d74844feb4f/server.jar",
     "sha1": "d443ec98f3f3ee2dc92e0788d6d83d74844feb4f",
     "version": "23w51b",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/1e4117f130f7ea6af64231692b895cfcabb5a96d/23w51b.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/08d3cd3cb01847276f4298c812319ced6a1a3c35/23w51b.json"
   },
   "23w51a": {
     "url": "https://piston-data.mojang.com/v1/objects/e44e1d8c34f3020b0485ddd1436e91134b7de9a3/server.jar",
     "sha1": "e44e1d8c34f3020b0485ddd1436e91134b7de9a3",
     "version": "23w51a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/660a7c56659697c5023d7861058dcc22de950776/23w51a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/c7dcc4be31932da33535f9533eee965d39caef15/23w51a.json"
   },
   "24w03a": {
     "url": "https://piston-data.mojang.com/v1/objects/730a3ef2f99f6a822aa504bfee2eb5372d826293/server.jar",
     "sha1": "730a3ef2f99f6a822aa504bfee2eb5372d826293",
     "version": "24w03a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/e9417d7a6cb6f621dcb8c9cbe15efc792ea3102c/24w03a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/d724d534aba93f0f1e0981f340b820ea9317fba4/24w03a.json"
   },
   "24w03b": {
     "url": "https://piston-data.mojang.com/v1/objects/5b9a529dc40d8394cbd6203a8ebe66c8e2f86fd4/server.jar",
     "sha1": "5b9a529dc40d8394cbd6203a8ebe66c8e2f86fd4",
     "version": "24w03b",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/5478f2bbed814d7eb80bc6b6cd15656710cba896/24w03b.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/81a2e7c88c0c735276f7d75082312824b38dd047/24w03b.json"
   },
   "24w04a": {
     "url": "https://piston-data.mojang.com/v1/objects/d9f13751240a2fe4e85be1c839d9a4de1413c251/server.jar",
     "sha1": "d9f13751240a2fe4e85be1c839d9a4de1413c251",
     "version": "24w04a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/ba80f1851643920c2c1f3ad82df16edd22294deb/24w04a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/ec061c56449d3e6851b0673442642618e71901a4/24w04a.json"
   },
   "24w05a": {
     "url": "https://piston-data.mojang.com/v1/objects/cc0f01e6406fa8a2b50c3c06edef74e7a7bf74de/server.jar",
     "sha1": "cc0f01e6406fa8a2b50c3c06edef74e7a7bf74de",
     "version": "24w05a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/029352b0b622f411631f85f0610e21eac1864105/24w05a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/b7337165988260e4056b146bb4df30019befd959/24w05a.json"
   },
   "24w05b": {
     "url": "https://piston-data.mojang.com/v1/objects/189526bf25c06f7c0071aa637bc5f3668a6457d4/server.jar",
     "sha1": "189526bf25c06f7c0071aa637bc5f3668a6457d4",
     "version": "24w05b",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/58b1e45a8b26340336f3d7482a0eb4c904c431a4/24w05b.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/196e1c7a1d9ea7a0af840ad7c9e90d34cc63afc1/24w05b.json"
   },
   "24w06a": {
     "url": "https://piston-data.mojang.com/v1/objects/703cffc390ff71b7900d7a4356f48bc2108b448e/server.jar",
     "sha1": "703cffc390ff71b7900d7a4356f48bc2108b448e",
     "version": "24w06a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/4da08ab75669aeba6806d9a65a2d3dca3a3dba74/24w06a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/6d3b71c3152d64a9a0ed959a90ec22630316c958/24w06a.json"
   },
   "24w07a": {
     "url": "https://piston-data.mojang.com/v1/objects/94acd52e9b9392e21a06231bdc4f8f0cd6ccb2af/server.jar",
     "sha1": "94acd52e9b9392e21a06231bdc4f8f0cd6ccb2af",
     "version": "24w07a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/ce9bec01f10d47d68f7f2bf8a742c7ca4e2c5b69/24w07a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a606e4ecd705ead291ee208220fadae1df26c0d3/24w07a.json"
   },
   "24w09a": {
     "url": "https://piston-data.mojang.com/v1/objects/7c70922198a2d18e0252c315b55623b822b4e910/server.jar",
     "sha1": "7c70922198a2d18e0252c315b55623b822b4e910",
     "version": "24w09a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/4498f8da48788f78ce3eeda1cfbea28c1c1cda04/24w09a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/3d0881c25b9f2605a0548c64ef2340241f989022/24w09a.json"
   },
   "24w10a": {
     "url": "https://piston-data.mojang.com/v1/objects/9f8e96ebe4db0323653111b28df63f66395cb19d/server.jar",
     "sha1": "9f8e96ebe4db0323653111b28df63f66395cb19d",
     "version": "24w10a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/3669571647f185cea804b0f6b42c3f72f9d0be45/24w10a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/3f18431931a79f81d7250190d1b3d9b97ebf14c8/24w10a.json"
   },
   "24w11a": {
     "url": "https://piston-data.mojang.com/v1/objects/00cab0438130dc3e6ae91f53387bb96ae7986d31/server.jar",
     "sha1": "00cab0438130dc3e6ae91f53387bb96ae7986d31",
     "version": "24w11a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/6eeb26e0e64f4a80cc0c403e247f0d1f85782e5a/24w11a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/86f581fda1d2d4411f6c41e2021504ff201d6594/24w11a.json"
   },
   "24w12a": {
     "url": "https://piston-data.mojang.com/v1/objects/6f036460d361ce1e645bba365a72be2eed35ec01/server.jar",
     "sha1": "6f036460d361ce1e645bba365a72be2eed35ec01",
     "version": "24w12a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/2a035fedeb2ec031af46712073f4308e01d1dd56/24w12a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/3b6e8bfb5c75df33ba84fcab65c5281a6c185eec/24w12a.json"
   },
   "24w13a": {
     "url": "https://piston-data.mojang.com/v1/objects/2fd2113b7b81cc78cb4a76939a6c11840d57036d/server.jar",
     "sha1": "2fd2113b7b81cc78cb4a76939a6c11840d57036d",
     "version": "24w13a",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/4989d33d1abdb2584f1b563400f6d140723b4015/24w13a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/0dac48ff0905db09ed0d5f1ea8c68d6633bbd835/24w13a.json"
   },
   "24w14potato": {
     "url": "https://piston-data.mojang.com/v1/objects/2d29eee4f5a71f323d20b36d623e2ec21dab74f7/server.jar",
     "sha1": "2d29eee4f5a71f323d20b36d623e2ec21dab74f7",
     "version": "24w14potato",
     "javaVersion": 17,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/0def59b5f9c508aa12f007024428fbab5fc5d83d/24w14potato.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a3db31916b9e64d7259d3f7523ae25ee73016f64/24w14potato.json"
   },
   "24w14a": {
     "url": "https://piston-data.mojang.com/v1/objects/960cb0e5c794b02abdbcdbdc15b4de058b222118/server.jar",
     "sha1": "960cb0e5c794b02abdbcdbdc15b4de058b222118",
     "version": "24w14a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/53d250e601f0d9aa264d6c4e9f8b37494bce0856/24w14a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/59e2624af0d5edb24d4cfd25c4120d5f1c45abb6/24w14a.json"
   },
   "1.20.5-pre1": {
     "url": "https://piston-data.mojang.com/v1/objects/018c4aa3b1dcd5ac4487456de062072de750f729/server.jar",
     "sha1": "018c4aa3b1dcd5ac4487456de062072de750f729",
     "version": "1.20.5-pre1",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/930031993bf3de8016558bbe22b1c62655c73fc0/1.20.5-pre1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a9b300e0f3a154710fe7f9891385274f7f9e7d16/1.20.5-pre1.json"
   },
   "1.20.5-pre2": {
     "url": "https://piston-data.mojang.com/v1/objects/c794b404663758cba43c67d097a25c5d4eb84a37/server.jar",
     "sha1": "c794b404663758cba43c67d097a25c5d4eb84a37",
     "version": "1.20.5-pre2",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/26b5e85f17f71367f037582388362a2cfd8b2853/1.20.5-pre2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/71f305396213d90ebad98de1ac18bcf02d157103/1.20.5-pre2.json"
   },
   "1.20.5-pre3": {
     "url": "https://piston-data.mojang.com/v1/objects/5ac067ccc569ef9e2177cf4331c8e82d3e072692/server.jar",
     "sha1": "5ac067ccc569ef9e2177cf4331c8e82d3e072692",
     "version": "1.20.5-pre3",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/40e5b497f141da6def0512432d0b48a2be282d89/1.20.5-pre3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/3219d3c75a74237f3fa71b99d83e06f10444e726/1.20.5-pre3.json"
   },
   "1.20.5-pre4": {
     "url": "https://piston-data.mojang.com/v1/objects/2793397cf42243a69fca37ff0887e8560a36c583/server.jar",
     "sha1": "2793397cf42243a69fca37ff0887e8560a36c583",
     "version": "1.20.5-pre4",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f86cfc22b834f04798ba3098ef8afe2f42d23a94/1.20.5-pre4.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/502ec0d370812121732dbe4987623f0325283244/1.20.5-pre4.json"
   },
   "1.20.5-rc1": {
     "url": "https://piston-data.mojang.com/v1/objects/ec45f58d589dc1b00b25c6798dd10d2af70867e5/server.jar",
     "sha1": "ec45f58d589dc1b00b25c6798dd10d2af70867e5",
     "version": "1.20.5-rc1",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/0bc0ec7ae1b147c6c6beb65378adf9786731c78b/1.20.5-rc1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f4256a2c1f589eb3dec72e10ce839ee81f9f0f99/1.20.5-rc1.json"
   },
   "1.20.5-rc2": {
     "url": "https://piston-data.mojang.com/v1/objects/921814646156d838286dc0634a0031f042c6e0d2/server.jar",
     "sha1": "921814646156d838286dc0634a0031f042c6e0d2",
     "version": "1.20.5-rc2",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f6866027cc51c2f16c7463fe5d2df13ce1b486d1/1.20.5-rc2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/018645cb64bc1ef4cddc4a782a4640e2ff58f3d2/1.20.5-rc2.json"
   },
   "1.20.5-rc3": {
     "url": "https://piston-data.mojang.com/v1/objects/7d735a8eda6797ed196141b76e96b46546bde091/server.jar",
     "sha1": "7d735a8eda6797ed196141b76e96b46546bde091",
     "version": "1.20.5-rc3",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/11bf14d2c92e2a3c71580f59e971ffa4d013a483/1.20.5-rc3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/ba2f45aa4a2e47eef9a152ee79b99365112219b6/1.20.5-rc3.json"
   },
   "1.20.5": {
     "url": "https://piston-data.mojang.com/v1/objects/79493072f65e17243fd36a699c9a96b4381feb91/server.jar",
     "sha1": "79493072f65e17243fd36a699c9a96b4381feb91",
     "version": "1.20.5",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/dbd600d3e0d6666e0e66da73b09b84bb91f3a80d/1.20.5.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/ec54ee2340a22f27bc87586f761fdafd9f965b33/1.20.5.json"
   },
   "1.20.6-rc1": {
     "url": "https://piston-data.mojang.com/v1/objects/a9b9c22721ec3ac516627f30554f21ed7c23efe5/server.jar",
     "sha1": "a9b9c22721ec3ac516627f30554f21ed7c23efe5",
     "version": "1.20.6-rc1",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/ef77e782ce1d48cd608780ec6542ff8efe015c47/1.20.6-rc1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/398f6ecc6442b5800bcd14aa7ef295b536283cf9/1.20.6-rc1.json"
   },
   "1.20.6": {
     "url": "https://piston-data.mojang.com/v1/objects/145ff0858209bcfc164859ba735d4199aafa1eea/server.jar",
     "sha1": "145ff0858209bcfc164859ba735d4199aafa1eea",
     "version": "1.20.6",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/c2ef9fd70a1d8ada4004164f319a5d3eef62d31c/1.20.6.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/72665eac9bc85bb54b50a2d6c820e07ccf2c4113/1.20.6.json"
   },
   "24w18a": {
     "url": "https://piston-data.mojang.com/v1/objects/22618c686c86be630601e5d9fcf581674105c899/server.jar",
     "sha1": "22618c686c86be630601e5d9fcf581674105c899",
     "version": "24w18a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/fce711ac97e5b6345de89438121114c04f192b80/24w18a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/92e8b56922a909d09649429ebcc2a307f07648dc/24w18a.json"
   },
   "24w19b": {
     "url": "https://piston-data.mojang.com/v1/objects/447bfe84875399d44d383de7f534e1cc10bae9a5/server.jar",
     "sha1": "447bfe84875399d44d383de7f534e1cc10bae9a5",
     "version": "24w19b",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/30c8398eff2f913c611e9e4807cbab165c4d9ae9/24w19b.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/c583291246ce23b30f6f65eaaacaf2d3d6c66666/24w19b.json"
   },
   "24w19a": {
     "url": "https://piston-data.mojang.com/v1/objects/8088cca48fece804d29b368ab5bbcc27a540456c/server.jar",
     "sha1": "8088cca48fece804d29b368ab5bbcc27a540456c",
     "version": "24w19a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/233db828c556c31930116931c02be1f87f4e46ba/24w19a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/b69f3c2dfec6bbd090177bf02684c75a2f1e4be0/24w19a.json"
   },
   "24w20a": {
     "url": "https://piston-data.mojang.com/v1/objects/e3b1bcc2d7a09b6f1acfef7090ee64409feb3b94/server.jar",
     "sha1": "e3b1bcc2d7a09b6f1acfef7090ee64409feb3b94",
     "version": "24w20a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/5c792fc7114448167ba37021d5b6712599759146/24w20a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/8e84d2e73549e80c559d2c5df72cbadd7995746d/24w20a.json"
   },
   "24w21b": {
     "url": "https://piston-data.mojang.com/v1/objects/743d74805b64f83052fe449993f42182f76b129e/server.jar",
     "sha1": "743d74805b64f83052fe449993f42182f76b129e",
     "version": "24w21b",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/02351ab51d50d8edb3621918dcf6bfa144ae18fc/24w21b.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/3159509af659e9df158d9ddf276766ab47a73f87/24w21b.json"
   },
   "24w21a": {
     "url": "https://piston-data.mojang.com/v1/objects/6ba7192e60bedb3ff02db3c57b75f7ea56c63242/server.jar",
     "sha1": "6ba7192e60bedb3ff02db3c57b75f7ea56c63242",
     "version": "24w21a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/27b826d5f394fcb88810f8ffce22efdeadac35cc/24w21a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/ccde5f70fa28f57d81c8dcfcbc3d2669a492b03e/24w21a.json"
   },
   "1.21-pre1": {
     "url": "https://piston-data.mojang.com/v1/objects/57e59ee5d8bc6ce664a7d76de45f8df9c110381f/server.jar",
     "sha1": "57e59ee5d8bc6ce664a7d76de45f8df9c110381f",
     "version": "1.21-pre1",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a43743f384dcda99ba5e1dd8df2cb427792c1102/1.21-pre1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/6a9e2801ca2b7090b44c7e98487aee911e87ff58/1.21-pre1.json"
   },
   "1.21-pre2": {
     "url": "https://piston-data.mojang.com/v1/objects/3a8da3a1afcfb09d701fa17e405d09cd0c635748/server.jar",
     "sha1": "3a8da3a1afcfb09d701fa17e405d09cd0c635748",
     "version": "1.21-pre2",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/af7762232767324bb4249d6812a419a9dc83af71/1.21-pre2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/61dfd7a526a009fae544ae5b954099afb7b2dc3a/1.21-pre2.json"
   },
   "1.21-pre3": {
     "url": "https://piston-data.mojang.com/v1/objects/96266e18a95faa1c785ac852315e886d0e8bb174/server.jar",
     "sha1": "96266e18a95faa1c785ac852315e886d0e8bb174",
     "version": "1.21-pre3",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f729e0815a148b459b91f23d8d8a56dab7458410/1.21-pre3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/313d57717f0de4663bbe9100689c27f71ae0080d/1.21-pre3.json"
   },
   "1.21-pre4": {
     "url": "https://piston-data.mojang.com/v1/objects/14b1a86d9fcfc82c013e82910e8209617c3a721e/server.jar",
     "sha1": "14b1a86d9fcfc82c013e82910e8209617c3a721e",
     "version": "1.21-pre4",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/e44f67269b202be9f392f51f28227d1b22dffea1/1.21-pre4.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/e33ee22b6643732597f352b9f236bc18db63baf0/1.21-pre4.json"
   },
   "1.21-rc1": {
     "url": "https://piston-data.mojang.com/v1/objects/902101d2fb0f968b9c0ddb8b8cff9afef23f72c7/server.jar",
     "sha1": "902101d2fb0f968b9c0ddb8b8cff9afef23f72c7",
     "version": "1.21-rc1",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/2c5654a2245d891b576f99067655f513ba902119/1.21-rc1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/0cda13960a3aaa55ec3e275af35b7e292363e9f1/1.21-rc1.json"
   },
   "1.21": {
     "url": "https://piston-data.mojang.com/v1/objects/450698d1863ab5180c25d7c804ef0fe6369dd1ba/server.jar",
     "sha1": "450698d1863ab5180c25d7c804ef0fe6369dd1ba",
     "version": "1.21",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/20cd9ed9e0b03000fcd51b7c8bdc3dd578f90e59/1.21.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/54a701286f1497d9781f97095f3b5ad0bf027c4d/1.21.json"
   },
   "1.21.1-rc1": {
     "url": "https://piston-data.mojang.com/v1/objects/e56720aba46f7f07238c4c054a160fc942da9f78/server.jar",
     "sha1": "e56720aba46f7f07238c4c054a160fc942da9f78",
     "version": "1.21.1-rc1",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/b0f464d5efe5e1ff4ccdaf1852b65612df0c78c0/1.21.1-rc1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/04da814ab3677eaf6b66a0a220bb62138a0964c0/1.21.1-rc1.json"
   },
   "1.21.1": {
     "url": "https://piston-data.mojang.com/v1/objects/59353fb40c36d304f2035d51e7d6e6baa98dc05c/server.jar",
     "sha1": "59353fb40c36d304f2035d51e7d6e6baa98dc05c",
     "version": "1.21.1",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/4ff15ed09cdf54e6fc68fed9f24ac0b6a5cad437/1.21.1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/c3450e3aea95635510c29b470bb2b720023876e5/1.21.1.json"
   },
   "24w33a": {
     "url": "https://piston-data.mojang.com/v1/objects/90f9c80aeef3966343e661a1487b7918c90ae61d/server.jar",
     "sha1": "90f9c80aeef3966343e661a1487b7918c90ae61d",
     "version": "24w33a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/60904ce6dc7afb1e99680bd1aedd596bb7c02e6a/24w33a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/6f19da6a323552ad4a0964ed076cfaf3b3fe6048/24w33a.json"
   },
   "24w34a": {
     "url": "https://piston-data.mojang.com/v1/objects/ff16e26392a5ced7cfe52ffdc5461cd646b9b65d/server.jar",
     "sha1": "ff16e26392a5ced7cfe52ffdc5461cd646b9b65d",
     "version": "24w34a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/d714eb22601b2697e35dc43d23dd3884acbeccda/24w34a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/af48e4aabc97891a9470c6b5a8573f03506b25aa/24w34a.json"
   },
   "24w35a": {
     "url": "https://piston-data.mojang.com/v1/objects/93d259fdba93aa7d3c1763cfb0136295087e0de3/server.jar",
     "sha1": "93d259fdba93aa7d3c1763cfb0136295087e0de3",
     "version": "24w35a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/849430e6414c077bf481f579552b050f3dd46fd7/24w35a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/238cb55455fd5da8d572a671416cb5ea105f6dda/24w35a.json"
   },
   "24w36a": {
     "url": "https://piston-data.mojang.com/v1/objects/30663a50aaf407751ae9e704758364ed9433206d/server.jar",
     "sha1": "30663a50aaf407751ae9e704758364ed9433206d",
     "version": "24w36a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/e280f27b12b4c13cf39568992c69332f0c7c84bb/24w36a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/32578b0823b4550a57e6e2e4000c03dc68423115/24w36a.json"
   },
   "24w37a": {
     "url": "https://piston-data.mojang.com/v1/objects/4ba5f8917ac400474751b6e0f20d311d3b726fe7/server.jar",
     "sha1": "4ba5f8917ac400474751b6e0f20d311d3b726fe7",
     "version": "24w37a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a7f3a79b93f0835abbc9624ffa049da0db3795a7/24w37a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/d97b1a6737f61f67c12993498c257944c8e792b6/24w37a.json"
   },
   "24w38a": {
     "url": "https://piston-data.mojang.com/v1/objects/b87bfc3763d88a1364b8ac30fe6f2ac3550948f8/server.jar",
     "sha1": "b87bfc3763d88a1364b8ac30fe6f2ac3550948f8",
     "version": "24w38a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/82d7d2b88bebb89b1795cc60f8de367dde261184/24w38a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/4121c4144ee40cb8a222e8c673bf217741291368/24w38a.json"
   },
   "24w39a": {
     "url": "https://piston-data.mojang.com/v1/objects/31bc8a4f3c73e3873f4a0d42e7c65a7ae43cc44a/server.jar",
     "sha1": "31bc8a4f3c73e3873f4a0d42e7c65a7ae43cc44a",
     "version": "24w39a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/1c148d513303df80382774182bdfce8de91a1786/24w39a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/8582455929b6c5bdc11fb3e0b71f4b0a9c0b0863/24w39a.json"
   },
   "24w40a": {
     "url": "https://piston-data.mojang.com/v1/objects/2e2e224520156be9bc7c76be8158af9825d873d9/server.jar",
     "sha1": "2e2e224520156be9bc7c76be8158af9825d873d9",
     "version": "24w40a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/8113c39b330360edd153a7984b23423da8cfd361/24w40a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/9a989c868433640704858c8826a51b2584e2fef4/24w40a.json"
   },
   "1.21.2-pre1": {
     "url": "https://piston-data.mojang.com/v1/objects/7e6e5da8bb024227ffa0d24cfa3181e6a772bb76/server.jar",
     "sha1": "7e6e5da8bb024227ffa0d24cfa3181e6a772bb76",
     "version": "1.21.2-pre1",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/27ab8188265e3276b6df6f8f50bb5730413da990/1.21.2-pre1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f4165cefd8dbd41f8fd1266341ceeca955af6e2e/1.21.2-pre1.json"
   },
   "1.21.2-pre2": {
     "url": "https://piston-data.mojang.com/v1/objects/eddbd98f45ec134898b9a7657f4e3b679692dc45/server.jar",
     "sha1": "eddbd98f45ec134898b9a7657f4e3b679692dc45",
     "version": "1.21.2-pre2",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/6fae8520b0b6f09031f648fe7e30473aed66a3d6/1.21.2-pre2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/cc9d94bf28912cf2b782501cf53ae7ab41bd6cbb/1.21.2-pre2.json"
   },
   "1.21.2-pre3": {
     "url": "https://piston-data.mojang.com/v1/objects/8d2de8704771e210d69e7b7ac70d858a677bcb70/server.jar",
     "sha1": "8d2de8704771e210d69e7b7ac70d858a677bcb70",
     "version": "1.21.2-pre3",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/efee15f5b051f9aefed77621586a59c9344375ec/1.21.2-pre3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/4b521694d1639164d0b3319d27df0615c1743cff/1.21.2-pre3.json"
   },
   "1.21.2-pre4": {
     "url": "https://piston-data.mojang.com/v1/objects/aed86bb19e8fb39147c9a4534ab5e2b94fa569ea/server.jar",
     "sha1": "aed86bb19e8fb39147c9a4534ab5e2b94fa569ea",
     "version": "1.21.2-pre4",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/ddd05ef1caa9a7baaf983caee07b641c9e1e860f/1.21.2-pre4.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f249554e5f3804b9eecef07e21ddf60e2488623b/1.21.2-pre4.json"
   },
   "1.21.2-pre5": {
     "url": "https://piston-data.mojang.com/v1/objects/c3294c5538c63aaa744313c8b98276bb26490a85/server.jar",
     "sha1": "c3294c5538c63aaa744313c8b98276bb26490a85",
     "version": "1.21.2-pre5",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/fc8a4718891e067d4aa43016dafbbf92110e662e/1.21.2-pre5.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/1de2fff410129b92daf962eefd553ee9e461a983/1.21.2-pre5.json"
   },
   "1.21.2-rc1": {
     "url": "https://piston-data.mojang.com/v1/objects/8db23b5e87d998956ac5b9a5d94d1b4db4b9ea44/server.jar",
     "sha1": "8db23b5e87d998956ac5b9a5d94d1b4db4b9ea44",
     "version": "1.21.2-rc1",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/2f91c7fcb9b7a24212d901fdfa48ab770babadb5/1.21.2-rc1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/8efb804b2b7a5d3cf4de87bd1b8ca3329f8dc585/1.21.2-rc1.json"
   },
   "1.21.2-rc2": {
     "url": "https://piston-data.mojang.com/v1/objects/d0601b3f493bb5b4e421ef35b676d4cb9c1f606f/server.jar",
     "sha1": "d0601b3f493bb5b4e421ef35b676d4cb9c1f606f",
     "version": "1.21.2-rc2",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/d0416dc8a2fa3242a9b4fb4c5e9d155adcb779cb/1.21.2-rc2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/e6c53ae6e38c99f5976cc1cf6ae6ac67b54cfabe/1.21.2-rc2.json"
   },
   "1.21.2": {
     "url": "https://piston-data.mojang.com/v1/objects/7bf95409b0d9b5388bfea3704ec92012d273c14c/server.jar",
     "sha1": "7bf95409b0d9b5388bfea3704ec92012d273c14c",
     "version": "1.21.2",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/853942082071ccefa0e5fe567fd277ac72fc8e86/1.21.2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/545a840bfb5beec5a6b4808fc6aa7d288c656fef/1.21.2.json"
   },
   "1.21.3": {
     "url": "https://piston-data.mojang.com/v1/objects/45810d238246d90e811d896f87b14695b7fb6839/server.jar",
     "sha1": "45810d238246d90e811d896f87b14695b7fb6839",
     "version": "1.21.3",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/12a5ac7e6a3cc54f1d4dd504bb679d64943a0d0b/1.21.3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/e6ab06dc5d2bfd9e2e9cb1b7fe718246b79db670/1.21.3.json"
   },
   "24w44a": {
     "url": "https://piston-data.mojang.com/v1/objects/5d233307681e1b46dfd4fba4f022c1cac2b58e60/server.jar",
     "sha1": "5d233307681e1b46dfd4fba4f022c1cac2b58e60",
     "version": "24w44a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/e2f665383c4262e1fb75f9bd97779a07ce66a183/24w44a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/6200246b8b56891bcbeebde2f09b0dcd0f8e18d2/24w44a.json"
   },
   "24w45a": {
     "url": "https://piston-data.mojang.com/v1/objects/8bbe822806cfdbeb9f6fc55d18fa1e8080e60047/server.jar",
     "sha1": "8bbe822806cfdbeb9f6fc55d18fa1e8080e60047",
     "version": "24w45a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/0f5da2b88d436214673fa52395d6e56f4671852b/24w45a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a8804584ff9d51e186c2dd6ac5b1c8de168ec388/24w45a.json"
   },
   "24w46a": {
     "url": "https://piston-data.mojang.com/v1/objects/9b2e96ae27afaf9a6c682c5d92d37a99da4a8d1a/server.jar",
     "sha1": "9b2e96ae27afaf9a6c682c5d92d37a99da4a8d1a",
     "version": "24w46a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/88deca8f7785c0049056566e647c1a949b36b0f8/24w46a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/85fc6a63cf525a5670bd85a75544f48a0e13f6dc/24w46a.json"
   },
   "1.21.4-pre1": {
     "url": "https://piston-data.mojang.com/v1/objects/4e5fdbf4ecd53962e72a75d4abfc2455e0ae0c1b/server.jar",
     "sha1": "4e5fdbf4ecd53962e72a75d4abfc2455e0ae0c1b",
     "version": "1.21.4-pre1",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/48ecc74c83a91506166a5f210c6dab70dd076d11/1.21.4-pre1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/5bf13a1b2ea6215e9d05511bb88b702cd5762433/1.21.4-pre1.json"
   },
   "1.21.4-pre2": {
     "url": "https://piston-data.mojang.com/v1/objects/0d53352b9a13a05b8c314c93418347b6ef38cc52/server.jar",
     "sha1": "0d53352b9a13a05b8c314c93418347b6ef38cc52",
     "version": "1.21.4-pre2",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/80390f6ab172b5f6f8f81f5de7c11ff2d56f8d1c/1.21.4-pre2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f9dcd0e12077f84dcfa349faf4e3bcf7ca772d2e/1.21.4-pre2.json"
   },
   "1.21.4-pre3": {
     "url": "https://piston-data.mojang.com/v1/objects/b4452bf086905750376d2014c3b1063aca14320f/server.jar",
     "sha1": "b4452bf086905750376d2014c3b1063aca14320f",
     "version": "1.21.4-pre3",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/187d130edcdfccb25d1e82fc92ab9a1072a557bf/1.21.4-pre3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f0151685281a614bfa6b0dfd0709a310d49dab71/1.21.4-pre3.json"
   },
   "1.21.4-rc1": {
     "url": "https://piston-data.mojang.com/v1/objects/58f4bdb6af6053819d5483deba9e84194e6e2aae/server.jar",
     "sha1": "58f4bdb6af6053819d5483deba9e84194e6e2aae",
     "version": "1.21.4-rc1",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/493071cff898399d8a89d9f410693a50a2117103/1.21.4-rc1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/86517f717fcf1fc698c2e6e9e0cfc07566eb36c1/1.21.4-rc1.json"
   },
   "1.21.4-rc3": {
     "url": "https://piston-data.mojang.com/v1/objects/653cd548ed5bb2a2bff08945878347f3a3b8844b/server.jar",
     "sha1": "653cd548ed5bb2a2bff08945878347f3a3b8844b",
     "version": "1.21.4-rc3",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/b0f9bda7424c985535fffc64fda63a31bfa9b19c/1.21.4-rc3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/10270e07a399c570e4b5721e4d7e00820140c5a3/1.21.4-rc3.json"
   },
   "1.21.4-rc2": {
     "url": "https://piston-data.mojang.com/v1/objects/894027b3be403fc387c289781f9fdaca0cdc1aef/server.jar",
     "sha1": "894027b3be403fc387c289781f9fdaca0cdc1aef",
     "version": "1.21.4-rc2",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/d4a05bfa8e68ad50a137a584501650ec70583e89/1.21.4-rc2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a332151aace91ec5626f26d66855533491ec475e/1.21.4-rc2.json"
   },
   "1.21.4": {
     "url": "https://piston-data.mojang.com/v1/objects/4707d00eb834b446575d89a61a11b5d548d8c001/server.jar",
     "sha1": "4707d00eb834b446575d89a61a11b5d548d8c001",
     "version": "1.21.4",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a22eccef020600a94f69dd05ccc9c250928bef06/1.21.4.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f667453e874c99bf190dc5c4233def1e66cc1aa0/1.21.4.json"
   },
   "25w02a": {
     "url": "https://piston-data.mojang.com/v1/objects/d9bf4ff75df54a19c19cb4fbc37f020a734904e5/server.jar",
     "sha1": "d9bf4ff75df54a19c19cb4fbc37f020a734904e5",
     "version": "25w02a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/61db2134a00e67016f174b86dfdfec54f76f2835/25w02a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/5bc5f5f201cd6ff3177af4187d917deb3a2a0f41/25w02a.json"
   },
   "25w03a": {
     "url": "https://piston-data.mojang.com/v1/objects/e003d151668a0eff64c1191972707655e341f8f5/server.jar",
     "sha1": "e003d151668a0eff64c1191972707655e341f8f5",
     "version": "25w03a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/ec053f3914f91c3830bbd55ec40b1cb904bed871/25w03a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/92ce04f5bbaa737be7e6f78d1da9fb4a12fd46bf/25w03a.json"
   },
   "25w04a": {
     "url": "https://piston-data.mojang.com/v1/objects/28a9d30423b1c50da661b95e754be9d5f0c871d4/server.jar",
     "sha1": "28a9d30423b1c50da661b95e754be9d5f0c871d4",
     "version": "25w04a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/12ee5ab9709d5a415f0030f998b4bf1ea233d49f/25w04a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/2a375cc36f99471be231adb08a7795b0ab0bd63b/25w04a.json"
   },
   "25w05a": {
     "url": "https://piston-data.mojang.com/v1/objects/2c873903a90c9633dd6bd2e3501046100daceafd/server.jar",
     "sha1": "2c873903a90c9633dd6bd2e3501046100daceafd",
     "version": "25w05a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/88b64a7172b64d0e12f3164a55e463d198080ed4/25w05a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/b1048aa90b8165d050b35e9bcbcf01953121a0d0/25w05a.json"
   },
   "25w06a": {
     "url": "https://piston-data.mojang.com/v1/objects/f26930e08de4a4d8a0c6b6492b97bb51e63a369d/server.jar",
     "sha1": "f26930e08de4a4d8a0c6b6492b97bb51e63a369d",
     "version": "25w06a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/ce135342d43d0dc7d2188205085a46dd7c046970/25w06a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/ddae715793fc9c741f24e2d5e5879b76ae349ec8/25w06a.json"
   },
   "25w07a": {
     "url": "https://piston-data.mojang.com/v1/objects/f264312044768694831ad285fdde1d55e2f16c92/server.jar",
     "sha1": "f264312044768694831ad285fdde1d55e2f16c92",
     "version": "25w07a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/74a828cdc7a18b06e1d148b5be9a1cb87306b624/25w07a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/d36e7b8b6bd4f65865d5461b6ba4678e1a85141a/25w07a.json"
   },
   "25w08a": {
     "url": "https://piston-data.mojang.com/v1/objects/a813292f7680fa8e2c3514d9a55773badcee2dc9/server.jar",
     "sha1": "a813292f7680fa8e2c3514d9a55773badcee2dc9",
     "version": "25w08a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/4de9dce692df53c169ed077f7bc5c95fe0c3d562/25w08a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/ec76eb94034979c7b0cd9f42b6eed1324d8dd701/25w08a.json"
   },
   "25w09a": {
     "url": "https://piston-data.mojang.com/v1/objects/baab122c7652b302621f7befd5be40abef9b9b7c/server.jar",
     "sha1": "baab122c7652b302621f7befd5be40abef9b9b7c",
     "version": "25w09a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/780e9583f8963e3cca6545ac39748c6cc4cc14c6/25w09a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a85ac7c1e33aa399425c79a7fb30217ad2134385/25w09a.json"
   },
   "25w09b": {
     "url": "https://piston-data.mojang.com/v1/objects/99da672b78a9ff683da6961096e4a6fd6e8db1ca/server.jar",
     "sha1": "99da672b78a9ff683da6961096e4a6fd6e8db1ca",
     "version": "25w09b",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/55f1aa1b9e142d5747dbc83454c646924c545829/25w09b.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/449fa618bbcf94211db32848d003c80006f6ee75/25w09b.json"
   },
   "25w10a": {
     "url": "https://piston-data.mojang.com/v1/objects/0177c3a044813dc7d10b43b14b7f47224bd43067/server.jar",
     "sha1": "0177c3a044813dc7d10b43b14b7f47224bd43067",
     "version": "25w10a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/4a74c7ac5019448f5979d4aa0fc3b3ab728f19c2/25w10a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/51cfd21910a3efd3671e45d6673dd9eca4c160bc/25w10a.json"
   },
   "1.21.5-pre1": {
     "url": "https://piston-data.mojang.com/v1/objects/b663ce11b5951546a74947c1896e0d4713188833/server.jar",
     "sha1": "b663ce11b5951546a74947c1896e0d4713188833",
     "version": "1.21.5-pre1",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/8ee0df080e0e4b25d65099dee986d0838dda9eee/1.21.5-pre1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/8c30e3c7e08a09a29fdaf7f34ee4421b6c10d451/1.21.5-pre1.json"
   },
   "1.21.5-pre2": {
     "url": "https://piston-data.mojang.com/v1/objects/7a6ec51f9e3095a8d2406042760d2989a1e8ad2b/server.jar",
     "sha1": "7a6ec51f9e3095a8d2406042760d2989a1e8ad2b",
     "version": "1.21.5-pre2",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/e0416769abcb2576abc55c693d6eec922b72cdd4/1.21.5-pre2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/c44bd1763448009ad52a2ac55cc828de311fd110/1.21.5-pre2.json"
   },
   "1.21.5-pre3": {
     "url": "https://piston-data.mojang.com/v1/objects/58ca36190d8fb3ab0b6af0fc4fa9b3604a463eac/server.jar",
     "sha1": "58ca36190d8fb3ab0b6af0fc4fa9b3604a463eac",
     "version": "1.21.5-pre3",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/2012a440df4e5faf46a31a69e29985ddac11360c/1.21.5-pre3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/c9ef1f0f5b0fca4a3376e7c1e6526d0747359bd7/1.21.5-pre3.json"
   },
   "1.21.5-rc1": {
     "url": "https://piston-data.mojang.com/v1/objects/6e5564e9b1a0a45d3cb028d5af591cd30e53b404/server.jar",
     "sha1": "6e5564e9b1a0a45d3cb028d5af591cd30e53b404",
     "version": "1.21.5-rc1",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/991d5722b828af41e98c4419a1e0188a67e157e8/1.21.5-rc1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/9ae6c1b454f6770a510509865e5fd5805db82290/1.21.5-rc1.json"
   },
   "1.21.5": {
     "url": "https://piston-data.mojang.com/v1/objects/e6ec2f64e6080b9b5d9b471b291c33cc7f509733/server.jar",
     "sha1": "e6ec2f64e6080b9b5d9b471b291c33cc7f509733",
     "version": "1.21.5",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/10343696965f53049a9e4295aca7179743631100/1.21.5.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/8d3aa4869773883e9fc2e486cf2547194cff444c/1.21.5.json"
   },
   "1.21.5-rc2": {
     "url": "https://piston-data.mojang.com/v1/objects/82b8d395a4984987224b97c7df08ced03f78bdff/server.jar",
     "sha1": "82b8d395a4984987224b97c7df08ced03f78bdff",
     "version": "1.21.5-rc2",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/dc8cd5e62a7834c37e5605bc6ba772edc5a4b8b2/1.21.5-rc2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/72f1b87eae48c6c64cf2819c0b58e55cabf60745/1.21.5-rc2.json"
   },
   "25w14craftmine": {
     "url": "https://piston-data.mojang.com/v1/objects/4527a9019e37e001770787e4523b505f79cac4c5/server.jar",
     "sha1": "4527a9019e37e001770787e4523b505f79cac4c5",
     "version": "25w14craftmine",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/e12cbe697eeb4912864cd0901cd415da093e2656/25w14craftmine.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/1b2057081b68c3fdfcec5eb14fd89646eabec1c9/25w14craftmine.json"
   },
   "25w15a": {
     "url": "https://piston-data.mojang.com/v1/objects/fed01fcdf4d2f37b3f847e08fd099714766533c3/server.jar",
     "sha1": "fed01fcdf4d2f37b3f847e08fd099714766533c3",
     "version": "25w15a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/e5ff17fe6716afe3c8ea9213c294608a6f457250/25w15a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/2278085a026d94a344fcf90aa4997b7a5bdf6b5c/25w15a.json"
   },
   "25w16a": {
     "url": "https://piston-data.mojang.com/v1/objects/3d8223843a659d8ebc33459864ba02b34485ea11/server.jar",
     "sha1": "3d8223843a659d8ebc33459864ba02b34485ea11",
     "version": "25w16a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/9295ea9e630e7f1e57440f6cfb3767faf9369af8/25w16a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/980d3c1d6eec3b00a0ac37b1f5e308c300ad2313/25w16a.json"
   },
   "25w17a": {
     "url": "https://piston-data.mojang.com/v1/objects/575756f90e54e5c2cd78997dd9e3579936aa9d6d/server.jar",
     "sha1": "575756f90e54e5c2cd78997dd9e3579936aa9d6d",
     "version": "25w17a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/6f71d18e1b32edb510728508d790fde0f0808669/25w17a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/8e2f24c8deb86d35d921810d8a130961a6dd85d0/25w17a.json"
   },
   "25w18a": {
     "url": "https://piston-data.mojang.com/v1/objects/e69d69f1817f6c52f6ad2ca73ee1ef8a6903e560/server.jar",
     "sha1": "e69d69f1817f6c52f6ad2ca73ee1ef8a6903e560",
     "version": "25w18a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/5a8bdac75de025337090564d3455534daad352e0/25w18a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/42fd9a4f7689e765b088a66c92b2e063e1369cfd/25w18a.json"
   },
   "25w19a": {
     "url": "https://piston-data.mojang.com/v1/objects/cd279a0a79fd62f41c9dd8d17d455d06ff4d8013/server.jar",
     "sha1": "cd279a0a79fd62f41c9dd8d17d455d06ff4d8013",
     "version": "25w19a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f7c9e93e414d7bb819c14d1c6a6f013622c87477/25w19a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/ca4ccb471e8a7e72887396a726c58c82d1765bcc/25w19a.json"
   },
   "25w20a": {
     "url": "https://piston-data.mojang.com/v1/objects/4b7a074f7813de85698c185100736fae64f9b4fa/server.jar",
     "sha1": "4b7a074f7813de85698c185100736fae64f9b4fa",
     "version": "25w20a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a9c131412489dac7517d5796bcf525aee4a92ec7/25w20a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a73da937425d962190c46d86d925ea4f36fba382/25w20a.json"
   },
   "25w21a": {
     "url": "https://piston-data.mojang.com/v1/objects/a5f7be5d2f05250abfc49639a26f399b8a8ebb61/server.jar",
     "sha1": "a5f7be5d2f05250abfc49639a26f399b8a8ebb61",
     "version": "25w21a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/380363d49d5ef9dbb34dae8bc627d318e5ba0d21/25w21a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/4abdd0d12583bdc9e90a66ecb6a78a65f283793e/25w21a.json"
   },
   "1.21.6-pre1": {
     "url": "https://piston-data.mojang.com/v1/objects/197f0896f6bafc45b7cd1c90b88f7979dfcc99fe/server.jar",
     "sha1": "197f0896f6bafc45b7cd1c90b88f7979dfcc99fe",
     "version": "1.21.6-pre1",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/92a91ef8d9ca887dfde8a0e3f4b3fe488501edd6/1.21.6-pre1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f811d986e506959245b25110dc5519383dda1b31/1.21.6-pre1.json"
   },
   "1.21.6-pre2": {
     "url": "https://piston-data.mojang.com/v1/objects/67fcbd0cf180f7223fa52c58e5c6a7ac05145686/server.jar",
     "sha1": "67fcbd0cf180f7223fa52c58e5c6a7ac05145686",
     "version": "1.21.6-pre2",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/3c251d2f7d712ccae801847afa97a79c4863f784/1.21.6-pre2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/d33548d31274020354075ef37541f35073aea273/1.21.6-pre2.json"
   },
   "1.21.6-pre3": {
     "url": "https://piston-data.mojang.com/v1/objects/03f53214df599b9e39a560b94d0df5636858c32f/server.jar",
     "sha1": "03f53214df599b9e39a560b94d0df5636858c32f",
     "version": "1.21.6-pre3",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/61214c154c1ac307556217ada18e03f1c07baaf4/1.21.6-pre3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/8e33508b43dc44727dcbea8a4c960a94425e6809/1.21.6-pre3.json"
   },
   "1.21.6-pre4": {
     "url": "https://piston-data.mojang.com/v1/objects/650e7d088d8b243a9159641cef75303587ba36bd/server.jar",
     "sha1": "650e7d088d8b243a9159641cef75303587ba36bd",
     "version": "1.21.6-pre4",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/ecc4ada57539ac2ae07d7d39d5330b9975120939/1.21.6-pre4.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/15dfd9d4eeea89ecacffb789aec22131a9bf943a/1.21.6-pre4.json"
   },
   "1.21.6-rc1": {
     "url": "https://piston-data.mojang.com/v1/objects/2794c776ee51c3f3bd6b111ecfe5926b4f49df19/server.jar",
     "sha1": "2794c776ee51c3f3bd6b111ecfe5926b4f49df19",
     "version": "1.21.6-rc1",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/b8a7852a1aaa811874a10e4b62997b337324d5cc/1.21.6-rc1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/9e35fcb5b404ec1162e012ef94a528c3290c566f/1.21.6-rc1.json"
   },
   "1.21.6": {
     "url": "https://piston-data.mojang.com/v1/objects/6e64dcabba3c01a7271b4fa6bd898483b794c59b/server.jar",
     "sha1": "6e64dcabba3c01a7271b4fa6bd898483b794c59b",
     "version": "1.21.6",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/6ccc08e6c5406e6c3436a4160b12ed0bd50ac881/1.21.6.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/9cecb1123b117baef412745c7b783dc152cec0ae/1.21.6.json"
   },
   "1.21.7-rc1": {
     "url": "https://piston-data.mojang.com/v1/objects/72716f71dfbc3d026a8577854ebaa69c63eb4474/server.jar",
     "sha1": "72716f71dfbc3d026a8577854ebaa69c63eb4474",
     "version": "1.21.7-rc1",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/2ef6e90b8e796c80821d2af06dc337938a8b618f/1.21.7-rc1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a9075c329ac223af240022749be9f02a7a161bb0/1.21.7-rc1.json"
   },
   "1.21.7-rc2": {
     "url": "https://piston-data.mojang.com/v1/objects/273c8ffdb3d05f4575376b43d8175716cab1a39f/server.jar",
     "sha1": "273c8ffdb3d05f4575376b43d8175716cab1a39f",
     "version": "1.21.7-rc2",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/e8df6f8c4b24150512dc38e7440bb9add95a8f1c/1.21.7-rc2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/2497e4d84743349d5132c51dd9c16084eaa1b047/1.21.7-rc2.json"
   },
   "1.21.7": {
     "url": "https://piston-data.mojang.com/v1/objects/05e4b48fbc01f0385adb74bcff9751d34552486c/server.jar",
     "sha1": "05e4b48fbc01f0385adb74bcff9751d34552486c",
     "version": "1.21.7",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/5f4233f3d41483a4f9f8b52c6669ad6eeaf4d2ae/1.21.7.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/226edc49a34d153ba85aa08abbe117b9bbcbe796/1.21.7.json"
   },
   "1.21.8-rc1": {
     "url": "https://piston-data.mojang.com/v1/objects/592535d9bcdb38db40da2d0033ce8494d1ef50d9/server.jar",
     "sha1": "592535d9bcdb38db40da2d0033ce8494d1ef50d9",
     "version": "1.21.8-rc1",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/d4bce8ccfbe424c18c1f0ff03da9cf6f62f1ca92/1.21.8-rc1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/e7004dad3c109d58a4271e4e12063f489e25f775/1.21.8-rc1.json"
   },
   "1.21.8": {
     "url": "https://piston-data.mojang.com/v1/objects/6bce4ef400e4efaa63a13d5e6f6b500be969ef81/server.jar",
     "sha1": "6bce4ef400e4efaa63a13d5e6f6b500be969ef81",
     "version": "1.21.8",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/5b389f09f9e789783f5093a706ab142d2d4aea8f/1.21.8.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/87eec4007b40f5ce0bd07dc225efe6105655182c/1.21.8.json"
   },
   "25w31a": {
     "url": "https://piston-data.mojang.com/v1/objects/b966ccab7666a9f0c8c955f022bda8c778830b99/server.jar",
     "sha1": "b966ccab7666a9f0c8c955f022bda8c778830b99",
     "version": "25w31a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/fca0f0878416f03b3419009c139e60ac067e71de/25w31a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/d21848c38ed81afc6d528a08b8086f1b07065a0d/25w31a.json"
   },
   "25w32a": {
     "url": "https://piston-data.mojang.com/v1/objects/c98a125ca315cac45bee91a7ecbc4920007ac5ff/server.jar",
     "sha1": "c98a125ca315cac45bee91a7ecbc4920007ac5ff",
     "version": "25w32a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/e10801072c58577a053de5da700e34dd2e1940bc/25w32a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/949e46956dab3a41e9003668b5273fbd5fff45e7/25w32a.json"
   },
   "25w33a": {
     "url": "https://piston-data.mojang.com/v1/objects/83027f72aa7957837aeeaef499c67105583d0928/server.jar",
     "sha1": "83027f72aa7957837aeeaef499c67105583d0928",
     "version": "25w33a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a02be9febdc1a1996ab39480641a85ac908141b0/25w33a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/fe6e85a49816b967d18ba1a29cba8670e1144798/25w33a.json"
   },
   "25w34b": {
     "url": "https://piston-data.mojang.com/v1/objects/29d04ae8f7b701c55de6ca1547cc558409ea5368/server.jar",
     "sha1": "29d04ae8f7b701c55de6ca1547cc558409ea5368",
     "version": "25w34b",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a57f17c36d3a4e39afe223b8e8a241cc587e82e6/25w34b.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/8bff77a2bac2d89df3608b8af667d09348d97661/25w34b.json"
   },
   "25w34a": {
     "url": "https://piston-data.mojang.com/v1/objects/34b22c38c3e77b96b0b8cda26687f4b2c2a5fb72/server.jar",
     "sha1": "34b22c38c3e77b96b0b8cda26687f4b2c2a5fb72",
     "version": "25w34a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/3c142077bc1a2084cb940eb804d9aa04c59685e7/25w34a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/9f24e0edca35a99e6ea92dc0e9cb062270d6e94b/25w34a.json"
   },
   "25w35a": {
     "url": "https://piston-data.mojang.com/v1/objects/7fb6965adce075e4e6b467ca620f59c76c0f1e52/server.jar",
     "sha1": "7fb6965adce075e4e6b467ca620f59c76c0f1e52",
     "version": "25w35a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/753a44cd8634f15d573d7db99a95d85465869134/25w35a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/40ddbd08a2b8663277533f1494835df68957aa41/25w35a.json"
   },
   "25w36b": {
     "url": "https://piston-data.mojang.com/v1/objects/bb1c647e67a8e17846f7f286d86597a3c3cc47ef/server.jar",
     "sha1": "bb1c647e67a8e17846f7f286d86597a3c3cc47ef",
     "version": "25w36b",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/47893d034460ba1b45f1cb6a727058648e831a57/25w36b.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/dc3de14695158f49bbb33ac899d18cfc9feb5620/25w36b.json"
   },
   "25w36a": {
     "url": "https://piston-data.mojang.com/v1/objects/4d094c84219be8bbe23bcec02e1c016e12717e17/server.jar",
     "sha1": "4d094c84219be8bbe23bcec02e1c016e12717e17",
     "version": "25w36a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/cf02068c950f2c8204e07bf4472408f51b320823/25w36a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/26f73e72fcde92a67e9c659a9db24e580197e0a6/25w36a.json"
   },
   "25w37a": {
     "url": "https://piston-data.mojang.com/v1/objects/9675164bd7a8ec5a876a05ac96637c77e9d82a24/server.jar",
     "sha1": "9675164bd7a8ec5a876a05ac96637c77e9d82a24",
     "version": "25w37a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/31897277e4385ae5f2f772f0334d9486f7d48de7/25w37a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/b1b777e8bbceec517749a16e1f15fb556ade82ec/25w37a.json"
   },
   "1.21.9-pre1": {
     "url": "https://piston-data.mojang.com/v1/objects/151da8959852dfbd1b20efbad31645b95cc8ba31/server.jar",
     "sha1": "151da8959852dfbd1b20efbad31645b95cc8ba31",
     "version": "1.21.9-pre1",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/fa5ebfc53b104d3da2f2e0db88fb9c090e653090/1.21.9-pre1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/208b9afbacfbfb4b4476e7135479852e664c3495/1.21.9-pre1.json"
   },
   "1.21.9-pre2": {
     "url": "https://piston-data.mojang.com/v1/objects/cd046af3f42191edbcc4870f11e06e95582dbbda/server.jar",
     "sha1": "cd046af3f42191edbcc4870f11e06e95582dbbda",
     "version": "1.21.9-pre2",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/8987e8097997bcd31d6d41acadb7635dbcefb60f/1.21.9-pre2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a265502ea20d3cdf8bf332ecf399fdb76f95e62f/1.21.9-pre2.json"
   },
   "1.21.9-pre3": {
     "url": "https://piston-data.mojang.com/v1/objects/3ac631d2f5fb8a22591f5fbc9d24c6e44e3dc0da/server.jar",
     "sha1": "3ac631d2f5fb8a22591f5fbc9d24c6e44e3dc0da",
     "version": "1.21.9-pre3",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/d1b5ab3ecc910184d647414b30d7fa6cb675e98a/1.21.9-pre3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/e4da61eed90ecd3932415333e657199069fc6d6c/1.21.9-pre3.json"
   },
   "1.21.9-pre4": {
     "url": "https://piston-data.mojang.com/v1/objects/b3aeb3c37aee8d24dde8fbcdba090ccc6987f48f/server.jar",
     "sha1": "b3aeb3c37aee8d24dde8fbcdba090ccc6987f48f",
     "version": "1.21.9-pre4",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/1d4eb7cfe1f724cbf869bc9f97623dea800bcf83/1.21.9-pre4.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/8f788814432a8791b70efd3e794bf3c7e0736cb9/1.21.9-pre4.json"
   },
   "25w41a": {
     "url": "https://piston-data.mojang.com/v1/objects/804aefaf397b417479e89144834e277ebde2ce71/server.jar",
     "sha1": "804aefaf397b417479e89144834e277ebde2ce71",
     "version": "25w41a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/31279dd9bcd46eca9100d62ec0bf9ff85eaa6ae2/25w41a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/ffd4866ae9853ecb4fe8a220a7ea303907a12592/25w41a.json"
   },
   "1.21.10": {
     "url": "https://piston-data.mojang.com/v1/objects/95495a7f485eedd84ce928cef5e223b757d2f764/server.jar",
     "sha1": "95495a7f485eedd84ce928cef5e223b757d2f764",
     "version": "1.21.10",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/92449bc6ae7a3f372a7077a2637558cc532ccffc/1.21.10.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/71b12df43a706cc1b20ec9867ed1f1c7e2e662a3/1.21.10.json"
   },
   "1.21.10-rc1": {
     "url": "https://piston-data.mojang.com/v1/objects/8de3d0ea7adb85af0f87f764f3dc186cc87736a3/server.jar",
     "sha1": "8de3d0ea7adb85af0f87f764f3dc186cc87736a3",
     "version": "1.21.10-rc1",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/e82cd6f1f14be55ebc27ca71d6af14f5ac4a899c/1.21.10-rc1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/9b41e2ce228c9ffd38f2864e54752a5ce75dbf0c/1.21.10-rc1.json"
   },
   "1.21.9": {
     "url": "https://piston-data.mojang.com/v1/objects/11e54c2081420a4d49db3007e66c80a22579ff2a/server.jar",
     "sha1": "11e54c2081420a4d49db3007e66c80a22579ff2a",
     "version": "1.21.9",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/1bdfdda74ef9e5bb9285e29b38536bd1c22180aa/1.21.9.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/660fcdf3c1dcbf8df054b494d60c5f3a0a4b6c78/1.21.9.json"
   },
   "1.21.9-rc1": {
     "url": "https://piston-data.mojang.com/v1/objects/12b937eebe1a732f9dd1db9ae6443070e1d30045/server.jar",
     "sha1": "12b937eebe1a732f9dd1db9ae6443070e1d30045",
     "version": "1.21.9-rc1",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/69c202e3b3bd054a7b3c3e360511cceb9d2349a1/1.21.9-rc1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/59e6748d8643e2a4aaf3ca82b73acbe3b502a25d/1.21.9-rc1.json"
   },
   "25w42a": {
     "url": "https://piston-data.mojang.com/v1/objects/d9c6cfd4ba84f5080206259d2563f75796f14470/server.jar",
     "sha1": "d9c6cfd4ba84f5080206259d2563f75796f14470",
     "version": "25w42a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/158834cac4edeb49726529b328a53e4bcb6ae957/25w42a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/09e15851242289f0d538d44b35c30db5988bb885/25w42a.json"
   },
   "25w43a": {
     "url": "https://piston-data.mojang.com/v1/objects/dac322a1091905430e2a6ade129a4915552455d0/server.jar",
     "sha1": "dac322a1091905430e2a6ade129a4915552455d0",
     "version": "25w43a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/c147962d69b2b2952eb4c2f1e79d6e333586e27a/25w43a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/0473debb9d4e9a7a05498c24129a5bec22932f9d/25w43a.json"
   },
   "25w44a": {
     "url": "https://piston-data.mojang.com/v1/objects/1ade1ebd6affbfed6dbfb2ce8864cf19efed07ba/server.jar",
     "sha1": "1ade1ebd6affbfed6dbfb2ce8864cf19efed07ba",
     "version": "25w44a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/e856b3228f651d2ce7c7ec8a2eed1dd191e0149f/25w44a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/9de80d8a93bdbc39c21ba7599733474f4b32d206/25w44a.json"
   },
   "25w45a": {
     "url": "https://piston-data.mojang.com/v1/objects/4c0fe96ca002d7049226a740194c8d7114bd5059/server.jar",
     "sha1": "4c0fe96ca002d7049226a740194c8d7114bd5059",
     "version": "25w45a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/7fbe761e27b139beefdb133abcbd9240d3271f9e/25w45a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/6a53beaa41e1e5a57ad012979154e291b475c04a/25w45a.json"
   },
   "25w46a": {
     "url": "https://piston-data.mojang.com/v1/objects/e61a72ec98fae895ef3e80b05269ae343c42fc0b/server.jar",
     "sha1": "e61a72ec98fae895ef3e80b05269ae343c42fc0b",
     "version": "25w46a",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/ab8a3cdec15af891982f551ab331419fec04108a/25w46a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/d74b14bea3b6cbb0d5dcc113a02f061a1ac1387a/25w46a.json"
   },
   "1.21.11-pre1": {
     "url": "https://piston-data.mojang.com/v1/objects/1087f90b4d73209318d87aa8deecfaae24861004/server.jar",
     "sha1": "1087f90b4d73209318d87aa8deecfaae24861004",
     "version": "1.21.11-pre1",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f7c77dad703c091be037267fb8a2ea85b3a5b594/1.21.11-pre1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/1e3013b4594c30add5f8926a0f4a7a01a4d9ad96/1.21.11-pre1.json"
   },
   "1.21.11-pre2": {
     "url": "https://piston-data.mojang.com/v1/objects/7f997b55094aa7754f25173aafef657449f02bec/server.jar",
     "sha1": "7f997b55094aa7754f25173aafef657449f02bec",
     "version": "1.21.11-pre2",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/7eb04a0efc09dc23635f0d1656d0cccd73da42bf/1.21.11-pre2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/18ca7f5325b26d0fe3a7631a2ba3d07bc8b68e4c/1.21.11-pre2.json"
   },
   "1.21.11-pre3": {
     "url": "https://piston-data.mojang.com/v1/objects/51c894709733663dd6e20edd7fa254b904402cab/server.jar",
     "sha1": "51c894709733663dd6e20edd7fa254b904402cab",
     "version": "1.21.11-pre3",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/e89f04d0ebc39aa4df25f267cdc6c1bf457825e4/1.21.11-pre3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/c5c97322b0cd6720d06dc6ad5a3df0d480b72c42/1.21.11-pre3.json"
   },
   "1.21.11-pre4": {
     "url": "https://piston-data.mojang.com/v1/objects/db1a9f24a4610f2f71e8991c11f70a4b62750c1b/server.jar",
     "sha1": "db1a9f24a4610f2f71e8991c11f70a4b62750c1b",
     "version": "1.21.11-pre4",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/c4a94fdc2e1c733e9091d3e6cf035f9591cef88b/1.21.11-pre4.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/401d4ecd309c23d8db0a1036277ffe2763c3a320/1.21.11-pre4.json"
   },
   "1.21.11-pre5": {
     "url": "https://piston-data.mojang.com/v1/objects/d62fa16c3bbb5c6809cbd45cd60f3396a9d543a3/server.jar",
     "sha1": "d62fa16c3bbb5c6809cbd45cd60f3396a9d543a3",
     "version": "1.21.11-pre5",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/0cf540d225bf45ac9e4afa18f58324904fb27975/1.21.11-pre5.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/93dd0a582f0f9670f24454a471139bdcfb1e42ea/1.21.11-pre5.json"
   },
   "1.21.11-rc1": {
     "url": "https://piston-data.mojang.com/v1/objects/7870d0bcde81c7e239f8fc9fc5838db432b555e3/server.jar",
     "sha1": "7870d0bcde81c7e239f8fc9fc5838db432b555e3",
     "version": "1.21.11-rc1",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/6b04c49639e890770fb8fd859ec23b393d622a9e/1.21.11-rc1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/c5f55806c0461c435b2c7608b2b512f5e91ac643/1.21.11-rc1.json"
   },
   "1.21.11-rc2": {
     "url": "https://piston-data.mojang.com/v1/objects/7715fc5af319bb0b75d383aefa058f1d263f29de/server.jar",
     "sha1": "7715fc5af319bb0b75d383aefa058f1d263f29de",
     "version": "1.21.11-rc2",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/61eed566f207242d9e8ceb2e630c312076c90a2e/1.21.11-rc2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/aa1ecb2b0ed09435952bcd14a4afd4eea1bca74d/1.21.11-rc2.json"
   },
   "1.21.11-rc3": {
     "url": "https://piston-data.mojang.com/v1/objects/2119f94fb84e2f4c38b5a8a7e5acb45840b3fad6/server.jar",
     "sha1": "2119f94fb84e2f4c38b5a8a7e5acb45840b3fad6",
     "version": "1.21.11-rc3",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/843d23a7e254701227ed3313332b391c0410c5ec/1.21.11-rc3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/7cddd1808b30b2c053a14dcf6c261e4decfb315e/1.21.11-rc3.json"
   },
   "1.21.11": {
     "url": "https://piston-data.mojang.com/v1/objects/64bb6d763bed0a9f1d632ec347938594144943ed/server.jar",
     "sha1": "64bb6d763bed0a9f1d632ec347938594144943ed",
     "version": "1.21.11",
     "javaVersion": 21,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/48375a2045a20182f402770c146485c94aef4d12/1.21.11.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/0cf08675e8ca56593f47d784776cb6cd39d1fde6/1.21.11.json"
   },
   "26.1-snapshot-1": {
     "url": "https://piston-data.mojang.com/v1/objects/99786473e61ff6fcf0df4db9e0d6c9012c196116/server.jar",
     "sha1": "99786473e61ff6fcf0df4db9e0d6c9012c196116",
     "version": "26.1-snapshot-1",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/253d5b6610345b0b373df4e6b6e7458d10ea76c8/26.1-snapshot-1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f875e48d3d36027fe1024245eec5d8dad53e0f07/26.1-snapshot-1.json"
   },
   "26.1-snapshot-2": {
     "url": "https://piston-data.mojang.com/v1/objects/165c30e5076a13848404f41692ff1e0126d0a6f3/server.jar",
     "sha1": "165c30e5076a13848404f41692ff1e0126d0a6f3",
     "version": "26.1-snapshot-2",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/c6690f81af639f09cd45d388516f5dc29e0c20c6/26.1-snapshot-2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/7f0d197ae6cf6741a6c9e90060b551c0df876fe9/26.1-snapshot-2.json"
   },
   "26.1-snapshot-3": {
     "url": "https://piston-data.mojang.com/v1/objects/430ae0858fe2663346745a7be773cebc68a79e31/server.jar",
     "sha1": "430ae0858fe2663346745a7be773cebc68a79e31",
     "version": "26.1-snapshot-3",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/0b3ddea995c1538d6f6d8ae5e02e55d6ce71de09/26.1-snapshot-3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/7bc7a27b190950a8333e06c4964e4e8ced928447/26.1-snapshot-3.json"
   },
   "26.1-snapshot-4": {
     "url": "https://piston-data.mojang.com/v1/objects/5b42d78a1619f4e1e537bbcd1f38b1b58c01bc56/server.jar",
     "sha1": "5b42d78a1619f4e1e537bbcd1f38b1b58c01bc56",
     "version": "26.1-snapshot-4",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/315fe4e82ce172016dee6dded685db92f55109a2/26.1-snapshot-4.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/e0d71716f676bc697945b76edb29616fcf74a89e/26.1-snapshot-4.json"
   },
   "26.1-snapshot-5": {
     "url": "https://piston-data.mojang.com/v1/objects/4e79b5742a989ae384d9bb032ecfe30ee55f0c48/server.jar",
     "sha1": "4e79b5742a989ae384d9bb032ecfe30ee55f0c48",
     "version": "26.1-snapshot-5",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/7ee45b8bcf47433f50950ce29634084d9f995f5f/26.1-snapshot-5.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/36c391816f0fc89f6a13f112df6d609b748758bb/26.1-snapshot-5.json"
   },
   "26.1-snapshot-6": {
     "url": "https://piston-data.mojang.com/v1/objects/944a97169c234da76b16df7e504bf47c3aba3da0/server.jar",
     "sha1": "944a97169c234da76b16df7e504bf47c3aba3da0",
     "version": "26.1-snapshot-6",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/b5f79e59138395ff2873d65139a2d40d78418a9b/26.1-snapshot-6.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/0e485f4ff30e8003cdf285d86ab2c7ffbb4b9eb8/26.1-snapshot-6.json"
   },
   "26.1-snapshot-7": {
     "url": "https://piston-data.mojang.com/v1/objects/d3b86d840aa59a7512b6a028d40762cf6e492eeb/server.jar",
     "sha1": "d3b86d840aa59a7512b6a028d40762cf6e492eeb",
     "version": "26.1-snapshot-7",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/e90fadcc73e05a625a921063f60ef9597f922102/26.1-snapshot-7.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/6e75398eb9910c99ef3c3d06097b7af4ae69359d/26.1-snapshot-7.json"
   },
   "26.1-snapshot-8": {
     "url": "https://piston-data.mojang.com/v1/objects/24c981e6e36754872607fa684d1479fc47135f23/server.jar",
     "sha1": "24c981e6e36754872607fa684d1479fc47135f23",
     "version": "26.1-snapshot-8",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/0b3bb8bb295c9685eb65f0661805c8630fd60f1c/26.1-snapshot-8.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/523efe7b876d1b29a5acde06a9143053c6b89330/26.1-snapshot-8.json"
   },
   "26.1-snapshot-9": {
     "url": "https://piston-data.mojang.com/v1/objects/96d4f0176139e428a7ae1070ad419691a3f399ec/server.jar",
     "sha1": "96d4f0176139e428a7ae1070ad419691a3f399ec",
     "version": "26.1-snapshot-9",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/c0dc9a07ca1e5a6623fec0f0c241dc8ca7a31ee1/26.1-snapshot-9.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/e49ea22d6d0b97351615d1404b765013996dce8a/26.1-snapshot-9.json"
   },
   "26.1-snapshot-10": {
     "url": "https://piston-data.mojang.com/v1/objects/2781a3d4108bffe9c38523ef6e6ddb1783afce52/server.jar",
     "sha1": "2781a3d4108bffe9c38523ef6e6ddb1783afce52",
     "version": "26.1-snapshot-10",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/9c6eebc2447857f5af603f18566cafd73a3e0c8f/26.1-snapshot-10.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/8e1d65ecbbbda540614c98976f2975099df00386/26.1-snapshot-10.json"
   },
   "26.1-snapshot-11": {
     "url": "https://piston-data.mojang.com/v1/objects/075b586f5d15168558250232227d6e65eb5f57b8/server.jar",
     "sha1": "075b586f5d15168558250232227d6e65eb5f57b8",
     "version": "26.1-snapshot-11",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/29afb3fe0b1a381cc17ed6611f4638b023c434d9/26.1-snapshot-11.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/dc6cbd3d2df637ae5fc6880aa882fd16724ce24d/26.1-snapshot-11.json"
   },
   "26.1-pre-1": {
     "url": "https://piston-data.mojang.com/v1/objects/07127fc27cad5f29b326cb9c5ef8bb24599e2c11/server.jar",
     "sha1": "07127fc27cad5f29b326cb9c5ef8bb24599e2c11",
     "version": "26.1-pre-1",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/27adb7747f62c9c1c2020f177bc541523c8fbf38/26.1-pre-1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/eda13e907ae8e2190f47ffd95ea6b5d9831a005b/26.1-pre-1.json"
   },
   "26.1-pre-2": {
     "url": "https://piston-data.mojang.com/v1/objects/f48ed6831e21ca9a94c508d7fef3e80d2fc7836e/server.jar",
     "sha1": "f48ed6831e21ca9a94c508d7fef3e80d2fc7836e",
     "version": "26.1-pre-2",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/b76f93f87a39d2eb623ccea945eb8004f83f461b/26.1-pre-2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/909845c7fd4ae24404168c181d048c408a46aeac/26.1-pre-2.json"
   },
   "26.1-pre-3": {
     "url": "https://piston-data.mojang.com/v1/objects/f731aaf0a0f6be00b5aaba1fabbd75ce750e92e4/server.jar",
     "sha1": "f731aaf0a0f6be00b5aaba1fabbd75ce750e92e4",
     "version": "26.1-pre-3",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/218876c054e96809cd3b9f7a799d53fe8df2b5b1/26.1-pre-3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/1d5ff1b8291da2fd9dc6b82821378ec8c5d66527/26.1-pre-3.json"
   },
   "26.1-rc-1": {
     "url": "https://piston-data.mojang.com/v1/objects/5f282bb1d2ca058ef0c31a42be5b9ad69bc9cea3/server.jar",
     "sha1": "5f282bb1d2ca058ef0c31a42be5b9ad69bc9cea3",
     "version": "26.1-rc-1",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f5ad3253b84492eb75423d1ed0262b761d1df20c/26.1-rc-1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/23b49737b5a401a6dc74420f3e8cafd50abfe883/26.1-rc-1.json"
   },
   "26.1-rc-2": {
     "url": "https://piston-data.mojang.com/v1/objects/6ee1a1062eb46dcefa721b519c5a6eebc1360a38/server.jar",
     "sha1": "6ee1a1062eb46dcefa721b519c5a6eebc1360a38",
     "version": "26.1-rc-2",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/2bc23bcc0db7da40736962c6c5461ff24c81e38d/26.1-rc-2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/3609617aa4e67b16bb5809cce8e2be5af65d0710/26.1-rc-2.json"
   },
   "26.1-rc-3": {
     "url": "https://piston-data.mojang.com/v1/objects/17e0a5221b14e1cc3d39eea8aa626b2d20671efc/server.jar",
     "sha1": "17e0a5221b14e1cc3d39eea8aa626b2d20671efc",
     "version": "26.1-rc-3",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/9b0cd2f7160011ed63356742d2b45de1c6be45e6/26.1-rc-3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/537853ae653822aa0d71f85ef185aab9b060097f/26.1-rc-3.json"
   },
   "26.1": {
     "url": "https://piston-data.mojang.com/v1/objects/3872a7f07a1a595e651aef8b058dfc2bb3772f46/server.jar",
     "sha1": "3872a7f07a1a595e651aef8b058dfc2bb3772f46",
     "version": "26.1",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/9c4f679e03f88f525a66014db329511af44f5c1c/26.1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/fd586a6602775d7cfa68bfddc6047a2b0868ef6a/26.1.json"
   },
   "26.1.1-rc-1": {
     "url": "https://piston-data.mojang.com/v1/objects/512dae33643c7234e9efaa5a71cac1f4e95b6a53/server.jar",
     "sha1": "512dae33643c7234e9efaa5a71cac1f4e95b6a53",
     "version": "26.1.1-rc-1",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/162e825eca4ede6a6661127612e26c44a034cb38/26.1.1-rc-1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/90797df8df44508a38ab16298bd58199f6363f9a/26.1.1-rc-1.json"
   },
   "26w14a": {
     "url": "https://piston-data.mojang.com/v1/objects/71feef42484d36d0eeba98ffb06f8bb845cbe0fc/server.jar",
     "sha1": "71feef42484d36d0eeba98ffb06f8bb845cbe0fc",
     "version": "26w14a",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f2ff4d4f6316580e065c9e0cd9304a3feca00a62/26w14a.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/c3823219bee33cad89881ea076c3be4ffe712bfa/26w14a.json"
   },
   "26.1.1": {
     "url": "https://piston-data.mojang.com/v1/objects/49c8195703ad0ba4f0a4efbccfd85a4a8ca57431/server.jar",
     "sha1": "49c8195703ad0ba4f0a4efbccfd85a4a8ca57431",
     "version": "26.1.1",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a0b6a9f29bc9606faf2e6cc2f3f2cdd7151ff23e/26.1.1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/46ff2a0c995667a92401450491326fb9455d2044/26.1.1.json"
   },
   "26.2-snapshot-1": {
     "url": "https://piston-data.mojang.com/v1/objects/3a540367d1b89155e253556ac855031da4ba090a/server.jar",
     "sha1": "3a540367d1b89155e253556ac855031da4ba090a",
     "version": "26.2-snapshot-1",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/af1ab6967f5040414593f8fb1f3c83fe5ff21a4b/26.2-snapshot-1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/edd9f0e236af6ed8b8206aa858de49615d28278a/26.2-snapshot-1.json"
   },
   "26.1.2-rc-1": {
     "url": "https://piston-data.mojang.com/v1/objects/fe4d20eceabf011b9e29c565db82d0ba0f3289ca/server.jar",
     "sha1": "fe4d20eceabf011b9e29c565db82d0ba0f3289ca",
     "version": "26.1.2-rc-1",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/82a6c1b7a15248e456b4d792c413dfaefd4fc6ec/26.1.2-rc-1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/df1100a4442ef57a6e114ee050efe2ca46bb375a/26.1.2-rc-1.json"
   },
   "26.2-snapshot-2": {
     "url": "https://piston-data.mojang.com/v1/objects/e6cefea7bf62cb0cc044794d7ebfe8ea5ee672a3/server.jar",
     "sha1": "e6cefea7bf62cb0cc044794d7ebfe8ea5ee672a3",
     "version": "26.2-snapshot-2",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/e175e849a108baa4f99a28033621cee2299c4ffb/26.2-snapshot-2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f4bebc5d2f18616e654593fa0de0bcaad1421250/26.2-snapshot-2.json"
   },
   "26.1.2": {
     "url": "https://piston-data.mojang.com/v1/objects/97ccd4c0ed3f81bbb7bfacddd1090b0c56f9bc51/server.jar",
     "sha1": "97ccd4c0ed3f81bbb7bfacddd1090b0c56f9bc51",
     "version": "26.1.2",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a221778cd191e89727e0130f351caafcaf4df22a/26.1.2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/e8f220e0a86281990a85efb5691d99418186ebfb/26.1.2.json"
   },
   "26.2-snapshot-3": {
     "url": "https://piston-data.mojang.com/v1/objects/5f2e44493daf3cd4ab757e59921313c9c8d95151/server.jar",
     "sha1": "5f2e44493daf3cd4ab757e59921313c9c8d95151",
     "version": "26.2-snapshot-3",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/7943f393caae0f73abee13c94e293ae9494900f6/26.2-snapshot-3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/49130cba0dd0f9aa95e2cf4d2b07a327a134e005/26.2-snapshot-3.json"
   },
   "26.2-snapshot-4": {
     "url": "https://piston-data.mojang.com/v1/objects/679190223788622aa5edfb9346fad3d0717087c5/server.jar",
     "sha1": "679190223788622aa5edfb9346fad3d0717087c5",
     "version": "26.2-snapshot-4",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/50e7accff5ffa4c0c93b5fc2eb150818ce1c4ce9/26.2-snapshot-4.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/337ecb0dba4888c9436df89a31f7ec6bdd8e83e0/26.2-snapshot-4.json"
   },
   "26.2-snapshot-5": {
     "url": "https://piston-data.mojang.com/v1/objects/dbcd57afe4cdba19be8c9e658d1e3a176d53a5db/server.jar",
     "sha1": "dbcd57afe4cdba19be8c9e658d1e3a176d53a5db",
     "version": "26.2-snapshot-5",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/08d80d5a6af05eff84c24de037d17bbdae5e5482/26.2-snapshot-5.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/44e78c83c2eb11636378cd85261d3a4b54fe87a2/26.2-snapshot-5.json"
   },
   "26.2-snapshot-6": {
     "url": "https://piston-data.mojang.com/v1/objects/8bdae5a048cd361668da1df06e81c4e590a36064/server.jar",
     "sha1": "8bdae5a048cd361668da1df06e81c4e590a36064",
     "version": "26.2-snapshot-6",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/5d7a27e3be5175b6db03e81de34f8198d52adfd5/26.2-snapshot-6.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/9eabc986a3d11627395c7aa73ba9e280795b0017/26.2-snapshot-6.json"
   },
   "26.2-snapshot-8": {
     "url": "https://piston-data.mojang.com/v1/objects/63a80c132f2270af2f43161db596fce69e3e5339/server.jar",
     "sha1": "63a80c132f2270af2f43161db596fce69e3e5339",
     "version": "26.2-snapshot-8",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/316b83606e3ac87e6fe0bf0e468c7b4b5d596204/26.2-snapshot-8.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a6712af501b61fc1ab534eb126802cdcf231ed05/26.2-snapshot-8.json"
   },
   "26.2-snapshot-7": {
     "url": "https://piston-data.mojang.com/v1/objects/64ec8e321dc8b1608ecf7b4a33cf12d328595641/server.jar",
     "sha1": "64ec8e321dc8b1608ecf7b4a33cf12d328595641",
     "version": "26.2-snapshot-7",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/01ec6628dc2f5aa88e9efc0a4d83ebc730994fb6/26.2-snapshot-7.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/0a3e7d09195b9f20bcdc20b51030385958922f14/26.2-snapshot-7.json"
   },
   "26.2-pre-1": {
     "url": "https://piston-data.mojang.com/v1/objects/4303619d9f1a22f51a98adbcd2d528f43c5b19bb/server.jar",
     "sha1": "4303619d9f1a22f51a98adbcd2d528f43c5b19bb",
     "version": "26.2-pre-1",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/b4f9d689078aca418391aabdbb4c8649fa6a8856/26.2-pre-1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/1af1005e7efd7e79e30ef66b74076d861bf27d60/26.2-pre-1.json"
   },
   "26.2-pre-2": {
     "url": "https://piston-data.mojang.com/v1/objects/b7c0d39bf9d7897dba2f9f725957224e74d89a0f/server.jar",
     "sha1": "b7c0d39bf9d7897dba2f9f725957224e74d89a0f",
     "version": "26.2-pre-2",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/3e92594b2db9aff1ba179cb675cf947ffefbc01c/26.2-pre-2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/21f7910e0e4f59d49f29a6fd1d5ff2b316b169f6/26.2-pre-2.json"
   },
   "26.2": {
     "url": "https://piston-data.mojang.com/v1/objects/823e2250d24b3ddac457a60c92a6a941943fcd6a/server.jar",
     "sha1": "823e2250d24b3ddac457a60c92a6a941943fcd6a",
     "version": "26.2",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/5d60a1dceaec1b87c0e0482536ed93cc38aed256/26.2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/b8e468c898065999058a254550f4bfd8266ffa89/26.2.json"
   },
   "26.2-rc-2": {
     "url": "https://piston-data.mojang.com/v1/objects/381955eb2f66d341c7614ba59fec62b57f1183b6/server.jar",
     "sha1": "381955eb2f66d341c7614ba59fec62b57f1183b6",
     "version": "26.2-rc-2",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a6fa4bb4edfc298ebb6bd29ed0a0fa6a1b831d75/26.2-rc-2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/7eeb38eac0fafc4ab6d309a2b18b2c2147a78feb/26.2-rc-2.json"
   },
   "26.2-rc-1": {
     "url": "https://piston-data.mojang.com/v1/objects/6e65feb9b2ac017030924af9d663e714c2464fbd/server.jar",
     "sha1": "6e65feb9b2ac017030924af9d663e714c2464fbd",
     "version": "26.2-rc-1",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f21c475b06c0280dfdcbef6c0ce43811ea872b12/26.2-rc-1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/284a8f9e49616d8cd46ff357db201bb32eb3a8d3/26.2-rc-1.json"
   },
   "26.2-pre-6": {
     "url": "https://piston-data.mojang.com/v1/objects/a319e7c59c1dfebbf494857f5604a798f115edb9/server.jar",
     "sha1": "a319e7c59c1dfebbf494857f5604a798f115edb9",
     "version": "26.2-pre-6",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/c05ed1a5f06cdca96bdc2f448624a3582f599bd7/26.2-pre-6.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/c279c5d29c5c9d5c5e2e3022b7203e1599f86751/26.2-pre-6.json"
   },
   "26.2-pre-5": {
     "url": "https://piston-data.mojang.com/v1/objects/af01bff67124778cea0a0d426147c1042e05bf8f/server.jar",
     "sha1": "af01bff67124778cea0a0d426147c1042e05bf8f",
     "version": "26.2-pre-5",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/2c2e6e47e913735a02abaa4a537352f6f9fe85b0/26.2-pre-5.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/4fbb62782dbcaf72e4a6a18bff4f0eecb198a036/26.2-pre-5.json"
   },
   "26.2-pre-4": {
     "url": "https://piston-data.mojang.com/v1/objects/99ee9aa4422d2067f83d33f833ad105e25f1d3c6/server.jar",
     "sha1": "99ee9aa4422d2067f83d33f833ad105e25f1d3c6",
     "version": "26.2-pre-4",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/6c04f537308a376cd7a6be33bca6f053c6ae8577/26.2-pre-4.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/efbe7cc5d094a6b238bddb4ab8255f4f7b510066/26.2-pre-4.json"
   },
   "26.2-pre-3": {
     "url": "https://piston-data.mojang.com/v1/objects/7229ab459c87c919034db33b6fc9ee7367a0bd97/server.jar",
     "sha1": "7229ab459c87c919034db33b6fc9ee7367a0bd97",
     "version": "26.2-pre-3",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/bba93a3bd817202da4c1221c9bd7b685f217b908/26.2-pre-3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/52d9ca5aad5ed187985e1906c850af6aa237cfd1/26.2-pre-3.json"
   },
   "26.3-snapshot-1": {
     "url": "https://piston-data.mojang.com/v1/objects/4d9ebd8b9dc87345ab770ceaf43fbeaeab05903f/server.jar",
     "sha1": "4d9ebd8b9dc87345ab770ceaf43fbeaeab05903f",
     "version": "26.3-snapshot-1",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/81b5180a655d197d4348375105379a4b28f7d5c7/26.3-snapshot-1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/2e83ac005ca00c97795db44014d7c7fe52df6f8b/26.3-snapshot-1.json"
   },
   "26.3-snapshot-2": {
     "url": "https://piston-data.mojang.com/v1/objects/a6e2ae24c95dc838456927661a82434d26936d2f/server.jar",
     "sha1": "a6e2ae24c95dc838456927661a82434d26936d2f",
     "version": "26.3-snapshot-2",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a87ba755bf21ab2d0a1f93b3fccede971c5a8ca8/26.3-snapshot-2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/1cd820338cd3c57f1ff8b5eacbad64a5fce764aa/26.3-snapshot-2.json"
   },
   "26.3-snapshot-3": {
     "url": "https://piston-data.mojang.com/v1/objects/6cd1e711f62dc45497df6f390a9e83ba6191be41/server.jar",
     "sha1": "6cd1e711f62dc45497df6f390a9e83ba6191be41",
     "version": "26.3-snapshot-3",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/10b0c5d234813062f2ae5f91e469b9f191ad4686/26.3-snapshot-3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/50f12fd9635205fa8dc79440df2ad243c7a83904/26.3-snapshot-3.json"
   },
   "26.3-snapshot-4": {
     "url": "https://piston-data.mojang.com/v1/objects/12ce9ccac727a0ff37ba4aea9d11a73c493d70ca/server.jar",
     "sha1": "12ce9ccac727a0ff37ba4aea9d11a73c493d70ca",
     "version": "26.3-snapshot-4",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/65dbb76a5d5b8ec0651f29c899cbb21bec625d97/26.3-snapshot-4.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/234aa45a68d0442317b2b70f452955b1fd6e834f/26.3-snapshot-4.json"
   },
   "26.3-snapshot-5": {
     "url": "https://piston-data.mojang.com/v1/objects/bc881a3fc6e63c490e614ab3bf9c43adc0449ab2/server.jar",
     "sha1": "bc881a3fc6e63c490e614ab3bf9c43adc0449ab2",
     "version": "26.3-snapshot-5",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/0e106ba949ccfc34aef5bf61184b7dce7a6e90ed/26.3-snapshot-5.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/3c12727c474096da7b6558ee2bc3733242af0d6e/26.3-snapshot-5.json"
   },
   "26.3-snapshot-6": {
     "url": "https://piston-data.mojang.com/v1/objects/14406bf8b96c4126ed01371a62e50703a7481247/server.jar",
     "sha1": "14406bf8b96c4126ed01371a62e50703a7481247",
     "version": "26.3-snapshot-6",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/b426ec36aece5dc0ce5ca181a31d6df2fba3a13d/26.3-snapshot-6.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/30a7b8875f656453d928e36bd4a61c3d6dcd4d47/26.3-snapshot-6.json"
   },
   "26.3-snapshot-7": {
     "url": "https://piston-data.mojang.com/v1/objects/06157fedd67ff4dd6e0e6fa4a9dd0af296f0dd61/server.jar",
     "sha1": "06157fedd67ff4dd6e0e6fa4a9dd0af296f0dd61",
     "version": "26.3-snapshot-7",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/59aad29d8d0685781b16820ca655af94f890c9d1/26.3-snapshot-7.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/be8cdc947423e960df0fa2abc08c593b3a5693ca/26.3-snapshot-7.json"
   },
   "26.3-snapshot-8": {
     "url": "https://piston-data.mojang.com/v1/objects/f56c190d1deda0a8e63592ae07b1cd7f26cccd3e/server.jar",
     "sha1": "f56c190d1deda0a8e63592ae07b1cd7f26cccd3e",
     "version": "26.3-snapshot-8",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/3b41b519fe90f7b282d61832faf87a00d3b0cbd9/26.3-snapshot-8.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/7cf487d74466eb5fb4d9f0084eab79f61c29f445/26.3-snapshot-8.json"
   },
   "26.3-snapshot-9": {
     "url": "https://piston-data.mojang.com/v1/objects/9580afcd37c63cb01e81d5d9f836f21b4d21c540/server.jar",
     "sha1": "9580afcd37c63cb01e81d5d9f836f21b4d21c540",
     "version": "26.3-snapshot-9",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/2353c3ae5005632e1030951ff9241f168b2b1025/26.3-snapshot-9.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/c6a7ad9bce5b44d6fa0f6beba08512fccef5c126/26.3-snapshot-9.json"
   },
   "26.3-snapshot-10": {
     "url": "https://piston-data.mojang.com/v1/objects/82cf54c229336e243fbf50d9f2a6a49734731d0d/server.jar",
     "sha1": "82cf54c229336e243fbf50d9f2a6a49734731d0d",
     "version": "26.3-snapshot-10",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/fb4edb3a4aa17f101410c9890ecae878d0e03343/26.3-snapshot-10.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/5d627c09e7ef616d2359425198531c32a4c9227f/26.3-snapshot-10.json"
   },
   "26.3-pre-1": {
     "url": "https://piston-data.mojang.com/v1/objects/1e6e3a06cc13cf6975a0921b272ab544798d4b06/server.jar",
     "sha1": "1e6e3a06cc13cf6975a0921b272ab544798d4b06",
     "version": "26.3-pre-1",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/937a261351ba5d7ff49b3a83b765a43dce632e0f/26.3-pre-1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/4dd2ea04684880453d7ea78d8e873e3bb3b0e196/26.3-pre-1.json"
   },
   "26.3-pre-2": {
     "url": "https://piston-data.mojang.com/v1/objects/1dcf227881b28b21cc1d03ba830273f0d2d26319/server.jar",
     "sha1": "1dcf227881b28b21cc1d03ba830273f0d2d26319",
     "version": "26.3-pre-2",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/308075ae84fb9974e229bd17090596ed6a0c1396/26.3-pre-2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/244219d9d023e83c7ecc0b96eab49eb44c2d59d4/26.3-pre-2.json"
   },
   "26.3-pre-3": {
     "url": "https://piston-data.mojang.com/v1/objects/74b30963f532fa08c5f32311cc7caa0de41bf29e/server.jar",
     "sha1": "74b30963f532fa08c5f32311cc7caa0de41bf29e",
     "version": "26.3-pre-3",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/1fa333d6fb37f3fde65776b2e2a702457fcf5353/26.3-pre-3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/847091ff735cdbe9765f33049d0d6c11d87c104b/26.3-pre-3.json"
   },
   "26.3-rc-1": {
     "url": "https://piston-data.mojang.com/v1/objects/7ae096efda2563d58a0c01575256f3db7669d386/server.jar",
     "sha1": "7ae096efda2563d58a0c01575256f3db7669d386",
     "version": "26.3-rc-1",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/8bea989ce0966ec4b65d58ad145cb93634461b64/26.3-rc-1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a5a2cb96eea4c5e694f8f103f2e537d3f7aedd40/26.3-rc-1.json"
   },
   "26.3-rc-2": {
     "url": "https://piston-data.mojang.com/v1/objects/26191a9be8f6bc3490dc368f94700a28508e04f1/server.jar",
     "sha1": "26191a9be8f6bc3490dc368f94700a28508e04f1",
     "version": "26.3-rc-2",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/b610a5ead09df10e68d9c17f3bb6318f3e6c741f/26.3-rc-2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/6454cb31cf611f3dd9b035bed326ce7365f6356f/26.3-rc-2.json"
   },
   "26.3-rc-3": {
     "url": "https://piston-data.mojang.com/v1/objects/6daddb59a36dfad698169693ed5c2326611f4fb7/server.jar",
     "sha1": "6daddb59a36dfad698169693ed5c2326611f4fb7",
     "version": "26.3-rc-3",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/9096b5288f389474daa00549012a99cc988571df/26.3-rc-3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f3378ce2dcc77531ba4f768fb8b0a060b39c80ce/26.3-rc-3.json"
   },
   "26.3": {
     "url": "https://piston-data.mojang.com/v1/objects/33680f5f2ac32864d6d7cf5e56a705fdb3e05f4c/server.jar",
     "sha1": "33680f5f2ac32864d6d7cf5e56a705fdb3e05f4c",
     "version": "26.3",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/d435b2abfa93b5c4170d29db9c1b1b07d82d4e51/26.3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a49f7d618fe9028d0a983d6dc24c8194b0e5dfb7/26.3.json"
   },
   "26.4-snapshot-1": {
     "url": "https://piston-data.mojang.com/v1/objects/1c5ef8ced87763278a406812e7f0932384c3bb44/server.jar",
     "sha1": "1c5ef8ced87763278a406812e7f0932384c3bb44",
     "version": "26.4-snapshot-1",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/5c2c0472bface2591cc19a6dad0ad1d438a50c68/26.4-snapshot-1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/a394c7c04720d75e00acf51f18e231fb2d627f57/26.4-snapshot-1.json"
   },
   "26.4-snapshot-2": {
     "url": "https://piston-data.mojang.com/v1/objects/e6cac6e2fa35d5847e60dede721ec75f7a28c34d/server.jar",
     "sha1": "e6cac6e2fa35d5847e60dede721ec75f7a28c34d",
     "version": "26.4-snapshot-2",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/643c0d2a0015f3604ef15961da3b3e03409c0128/26.4-snapshot-2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/3cfcb8cee0976fcf6b5dc760725f527c8336d029/26.4-snapshot-2.json"
   },
   "26.4-snapshot-3": {
     "url": "https://piston-data.mojang.com/v1/objects/2d89c95c030e635387448f332961074ce1adbb4b/server.jar",
     "sha1": "2d89c95c030e635387448f332961074ce1adbb4b",
     "version": "26.4-snapshot-3",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/5d24406d9f0baa5dd0a67e04242c29312f76b2f0/26.4-snapshot-3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f8bf5015e73fa127b4a8f9e58efa23ce2ea19129/26.4-snapshot-3.json"
   },
   "26.4-snapshot-4": {
     "url": "https://piston-data.mojang.com/v1/objects/46cf02cd84c4fe3417c094d2edb778df8722fe3d/server.jar",
     "sha1": "46cf02cd84c4fe3417c094d2edb778df8722fe3d",
     "version": "26.4-snapshot-4",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/08ff33ad7281d632e1c687f6735d906e3868c2ab/26.4-snapshot-4.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/e8b118cf4e986910b95bf372e932c23d71c62ad6/26.4-snapshot-4.json"
   },
   "26.4-snapshot-5": {
     "url": "https://piston-data.mojang.com/v1/objects/ed041232700614aeaaf72a6ea88b7f58ca3f8e4a/server.jar",
     "sha1": "ed041232700614aeaaf72a6ea88b7f58ca3f8e4a",
     "version": "26.4-snapshot-5",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/6d62c98f93a8ccd88cfabd0b9682fedab8fe8f78/26.4-snapshot-5.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/1eeebeaae3be35f7b6964befd9295388a3f41b4f/26.4-snapshot-5.json"
   },
   "26.4-snapshot-6": {
     "url": "https://piston-data.mojang.com/v1/objects/a022ed5cfa7e7f8a52c91b21ecf5a976b5a516f9/server.jar",
     "sha1": "a022ed5cfa7e7f8a52c91b21ecf5a976b5a516f9",
     "version": "26.4-snapshot-6",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/fb9b6b6736034a19accd9dd756e5d4e1a7b0b2cb/26.4-snapshot-6.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/87f9bb6faff5aa0fe36f228a749085b2fb4119f2/26.4-snapshot-6.json"
   },
   "26.4-snapshot-7": {
     "url": "https://piston-data.mojang.com/v1/objects/0870c02432ef2391ba7c586c3e113e98406aea20/server.jar",
     "sha1": "0870c02432ef2391ba7c586c3e113e98406aea20",
     "version": "26.4-snapshot-7",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f6b5048d09cfc32771bb761c9d74c2880ad5ac96/26.4-snapshot-7.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/185f1de25c3b6f186346bfaa769983b776bf788c/26.4-snapshot-7.json"
   },
   "26.4-snapshot-8": {
     "url": "https://piston-data.mojang.com/v1/objects/5c4d729eca710d0a83b2d54a2cc94216b568385c/server.jar",
     "sha1": "5c4d729eca710d0a83b2d54a2cc94216b568385c",
     "version": "26.4-snapshot-8",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/e33ecc910ecc9627aa9cf54410216693274bc908/26.4-snapshot-8.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/1bc7f6e749fa90ffe5049113b7c6372d987b0620/26.4-snapshot-8.json"
   },
   "26.4-snapshot-10": {
     "url": "https://piston-data.mojang.com/v1/objects/d713516162441e0961e1ccfb85d8feeb01b50fd6/server.jar",
     "sha1": "d713516162441e0961e1ccfb85d8feeb01b50fd6",
     "version": "26.4-snapshot-10",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/4ed2a063ea07747b246f858ec2ed795b6489e716/26.4-snapshot-10.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/0d982e186e78037806f08584771830137f6fd76c/26.4-snapshot-10.json"
   },
   "26.4-snapshot-9": {
     "url": "https://piston-data.mojang.com/v1/objects/c969aafcecae7859d466147c6847d63d28d545eb/server.jar",
     "sha1": "c969aafcecae7859d466147c6847d63d28d545eb",
     "version": "26.4-snapshot-9",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/b2b679ebf3d36a462e1b534c28835458cad95bd1/26.4-snapshot-9.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/811e9d1cf8687f76fef71bd994495b661a4a48bd/26.4-snapshot-9.json"
   },
   "26.4-pre-1": {
     "url": "https://piston-data.mojang.com/v1/objects/7ade6b7bb19a6ffbc3185c9227ab1871bf17e00e/server.jar",
     "sha1": "7ade6b7bb19a6ffbc3185c9227ab1871bf17e00e",
     "version": "26.4-pre-1",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/38bad310ccab5bb0088576d818d8382c4b35897d/26.4-pre-1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/875908ec78b750947ea212ba241d2cb8330c25c0/26.4-pre-1.json"
   },
   "26.4-pre-2": {
     "url": "https://piston-data.mojang.com/v1/objects/63feac922579f0c3e0081bf1c41613de8feb5db9/server.jar",
     "sha1": "63feac922579f0c3e0081bf1c41613de8feb5db9",
     "version": "26.4-pre-2",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/ea6d64af24eeab95516c0a9c1383093a3a0b3d8d/26.4-pre-2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/0d4e81636b6521c3cbc2488abbf6f964097b2d7e/26.4-pre-2.json"
   },
   "26.4-pre-3": {
     "url": "https://piston-data.mojang.com/v1/objects/c19f7697bf750d90313bac9abf9cfd3a7f2bf4b1/server.jar",
     "sha1": "c19f7697bf750d90313bac9abf9cfd3a7f2bf4b1",
     "version": "26.4-pre-3",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/20ed6b3af9580003930852d30572b91259c6212f/26.4-pre-3.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/6a8337e6a05582b876b3200c42b590cdfa7b79f8/26.4-pre-3.json"
   },
   "26.4-rc-1": {
     "url": "https://piston-data.mojang.com/v1/objects/5beed0a6d37bae91cc6553a71298a7c3db0af5e8/server.jar",
     "sha1": "5beed0a6d37bae91cc6553a71298a7c3db0af5e8",
     "version": "26.4-rc-1",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/497f37924d1dc6749db1a2f23e1bdae3047b7d07/26.4-rc-1.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/0a6411171693b914eb9fd49015d41f6a6d843395/26.4-rc-1.json"
   },
   "26.4-rc-2": {
     "url": "https://piston-data.mojang.com/v1/objects/da315bf704ae877f94da7f535e7ce13fdc88fe05/server.jar",
     "sha1": "da315bf704ae877f94da7f535e7ce13fdc88fe05",
     "version": "26.4-rc-2",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/87d8458e64734d435c7df2e368680fe6ee16d821/26.4-rc-2.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/26b6d95dfd8834d35ea2b24d885c13e4a38c88da/26.4-rc-2.json"
   },
   "26.4": {
     "url": "https://piston-data.mojang.com/v1/objects/61082a6d523bb729ae1e775a0c3c74bdee576c27/server.jar",
     "sha1": "61082a6d523bb729ae1e775a0c3c74bdee576c27",
     "version": "26.4",
     "javaVersion": 25,
-    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/f28593f100192e4ff35c66734d29aad86fc7afd8/26.4.json"
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/3a6156214e8e872d28b5b9e8a0ec6d668db7508c/26.4.json"
+  },
+  "26.4.1-rc-1": {
+    "url": "https://piston-data.mojang.com/v1/objects/3421d558ac681505722d22bead7ce1d317265e54/server.jar",
+    "sha1": "3421d558ac681505722d22bead7ce1d317265e54",
+    "version": "26.4.1-rc-1",
+    "javaVersion": 25,
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/0199d159e77f2117eca92d91d901a339599b61fe/26.4.1-rc-1.json"
   }
 }
