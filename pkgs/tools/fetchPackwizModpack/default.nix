@@ -72,6 +72,10 @@ let
 
         buildPhase = ''
           set -euo pipefail
+
+          mkdir staging
+          cd staging
+
           runHook preBuild
 
           curl -L "${bootstrapUrl}" > pack.toml
@@ -89,7 +93,6 @@ let
           runHook preInstall
 
           # Fix non-determinism
-          rm env-vars -r
           jq -Sc '.' packwiz.json | sponge packwiz.json
 
           mkdir -p $out
