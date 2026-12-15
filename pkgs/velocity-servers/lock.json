@@ -2797,10 +2797,42 @@
       "channel": "STABLE"
     }
   },
+  "4.4.1": {
+    "1": {
+      "url": "https://fill-data.papermc.io/v1/objects/b42e65870c967e066c4ec464fcebfa115658facb676e0cce6077116b094e0b78/velocity-4.4.1-1.jar",
+      "sha256": "b42e65870c967e066c4ec464fcebfa115658facb676e0cce6077116b094e0b78",
+      "channel": "STABLE"
+    }
+  },
   "4.4.1-SNAPSHOT": {
     "1": {
       "url": "https://fill-data.papermc.io/v1/objects/e3dd76c89e8dfa6a12dc5dd3429ea550fbdca3feb05e1dc3e4c4d063dd1a0b86/velocity-4.4.1-SNAPSHOT-1.jar",
       "sha256": "e3dd76c89e8dfa6a12dc5dd3429ea550fbdca3feb05e1dc3e4c4d063dd1a0b86",
+      "channel": "BETA"
+    },
+    "2": {
+      "url": "https://fill-data.papermc.io/v1/objects/c34b93bdc6be2d62a165a5b7b104a712a11db9e98d61bfc35c7a6cad60c54d8e/velocity-4.4.1-SNAPSHOT-2.jar",
+      "sha256": "c34b93bdc6be2d62a165a5b7b104a712a11db9e98d61bfc35c7a6cad60c54d8e",
+      "channel": "BETA"
+    },
+    "3": {
+      "url": "https://fill-data.papermc.io/v1/objects/b3fd99f844bbd66977ac22d55acbf45e2d963fb062e8a9dc1f1b221e46bf9588/velocity-4.4.1-SNAPSHOT-3.jar",
+      "sha256": "b3fd99f844bbd66977ac22d55acbf45e2d963fb062e8a9dc1f1b221e46bf9588",
+      "channel": "BETA"
+    },
+    "4": {
+      "url": "https://fill-data.papermc.io/v1/objects/d9a0bdb860a7e13e60e0cea752961813994876af1ad27d618b348e02f1108fc2/velocity-4.4.1-SNAPSHOT-4.jar",
+      "sha256": "d9a0bdb860a7e13e60e0cea752961813994876af1ad27d618b348e02f1108fc2",
+      "channel": "BETA"
+    },
+    "5": {
+      "url": "https://fill-data.papermc.io/v1/objects/b289072d1890d8b1be135ca06bdef0a09bba324f653bfca29b971176db637d81/velocity-4.4.1-SNAPSHOT-5.jar",
+      "sha256": "b289072d1890d8b1be135ca06bdef0a09bba324f653bfca29b971176db637d81",
+      "channel": "BETA"
+    },
+    "6": {
+      "url": "https://fill-data.papermc.io/v1/objects/ca59c21b578557afbca87f66c4c2275416550d2ec46c86c33bdee51622bac6f1/velocity-4.4.1-SNAPSHOT-6.jar",
+      "sha256": "ca59c21b578557afbca87f66c4c2275416550d2ec46c86c33bdee51622bac6f1",
       "channel": "BETA"
     }
   }
