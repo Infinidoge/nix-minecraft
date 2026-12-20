@@ -2835,5 +2835,17 @@
       "sha256": "ca59c21b578557afbca87f66c4c2275416550d2ec46c86c33bdee51622bac6f1",
       "channel": "BETA"
     }
+  },
+  "4.4.2-SNAPSHOT": {
+    "1": {
+      "url": "https://fill-data.papermc.io/v1/objects/5c06a5b994dd9aa3f443421d584b415027144e6fa06693ce941b11113392f661/velocity-4.4.2-SNAPSHOT-1.jar",
+      "sha256": "5c06a5b994dd9aa3f443421d584b415027144e6fa06693ce941b11113392f661",
+      "channel": "BETA"
+    },
+    "2": {
+      "url": "https://fill-data.papermc.io/v1/objects/082c594ad7a4676902327232e36932097a43671703fd5f34e1e19c539d457c86/velocity-4.4.2-SNAPSHOT-2.jar",
+      "sha256": "082c594ad7a4676902327232e36932097a43671703fd5f34e1e19c539d457c86",
+      "channel": "BETA"
+    }
   }
 }

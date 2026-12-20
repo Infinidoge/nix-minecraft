@@ -6518,5 +6518,10 @@
     "name": "quilt-loader-0.31.0-beta.7.jar",
     "url": "https://maven.quiltmc.org/repository/release/org/quiltmc/quilt-loader/0.31.0-beta.7/quilt-loader-0.31.0-beta.7.jar",
     "sha256": "1zjycqrn7mbhjr9g1hn655fr9fw0rnsldqawalqar7zfljfng4j3"
+  },
+  "org.quiltmc:quilt-loader:0.31.0-beta.9": {
+    "name": "quilt-loader-0.31.0-beta.9.jar",
+    "url": "https://maven.quiltmc.org/repository/release/org/quiltmc/quilt-loader/0.31.0-beta.9/quilt-loader-0.31.0-beta.9.jar",
+    "sha256": "1r2hc5q64qgd6w8ndkv30igm03h5kxfwgk15lvs4zjvq90r0m852"
   }
 }
