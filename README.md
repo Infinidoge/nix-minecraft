@@ -561,6 +561,8 @@ in
 }
 ```
 
+**Note**: Minecraft has security features around symlinks. Specifically, servers will not load from symlinked data packs by default, but will _recognize_ them, which can lead to empty data packs. It is recommended to use `servers.<name>.files` when working with data packs, as such.
+
 #### `servers.<name>.files`
 
 Things to copy into this server's data directory. Every option and example in `symlinks` works the same way for `files`, except that actual files are generated. Useful for configuration files that don't behave well when read-only.
