@@ -154,6 +154,67 @@ For convenience, `velocityServers.velocity` is equivalent to the latest version.
 
 `vanillaServers // fabricServers // quiltServers // legacyFabricServers // paperServers // purpurServers // neoforgeServers`. Will be used most often as it contains all of the different server versions across each mod loader. When using the overlay, this will replace the Nixpkgs `minecraftServers`.
 
+### `fetchModrinth`
+
+[Source](./pkgs/tools/fetchModrinth)
+
+This function allows you to easily fetch a Modrinth package, deterministically or non-deterministically.
+It is deterministic if all of its arguments are provided (trusting Modrinth as a source of truth), and will dynamically pick the latest stable version otherwise.
+
+The `project` (Modrinth slug), `gameVersion` (Minecraft version), and `loader` (loader; `"datapack"` for datapacks, `"minecraft"` for resource packs) arguments are mandatory. The `channel` (`"alpha"`, `"beta"`, or `"release"`) and `version` (not necessarily unique; can be shared across channels) arguments are optional. If a version is not provided, the latest version will be selected.
+An example:
+
+```nix
+let
+  fetchModrinth = attrs: fetchModrinth ({ gameVersion = "26.3"; } // attrs);
+in services.minecraft-servers.servers.matcha = {
+  enable = true;
+  package = pkgs.paperServers.paper-26_3;
+  serverProperties = {
+    motd = "now with umami!";
+    require-resource-pack = true;
+    resource-pack = "https://cdn.modrinth.com/data/QI0EmgZ1/versions/Yj0KPMtq/MFRP_1_12_10_26_3.zip";
+  };
+  symlinks = {
+    "world/datapacks/matcha-flavoured.zip" = fetchModrinth { project = "matcha-flavored"; loader = "datapack"; };
+    "plugins/voicechat.jar" = fetchModrinth { project = "simple-voice-chat"; loader = "paper"; };
+    "plugins/bluemap.jar" = fetchModrinth { project = "bluemap"; loader = "paper";  };
+  };
+  files = {
+    "plugins/BlueMap/core.conf" = pkgs.writeText "bluemap-core.conf" ''
+      accept-download: true
+      metrics: false
+    '';
+  };
+};
+```
+
+### `modrinthMods`
+
+[Source](./pkgs/tools/modrinthMods)
+
+This function wraps `fetchModrinth` to provide for ergonomically collecting mods.
+It takes in a list of default arguments, followd by a list of either package slugs or attr sets. An example:
+
+```nix
+services.minecraft-servers.servers.tectonic = {
+  enable = true;
+  serverProperties = {
+    motd = "M I N E C R A F T .";
+    difficulty = "hard";
+  };
+  package = pkgs.fabricServers.fabric-26_3.override { jre_headless = pkgs.jdk25.headless; };
+  symlinks = {
+    mods = modrinthMods { loader = "fabric"; gameVersion = "26.3"; } [
+      "fabric-api" "ferrite-core" "lithium"
+      { project = "simple-voice-chat"; channel = "beta"; }
+      "lithostitched" "tectonic"
+      { project = "biolith"; channel = "beta"; }
+    ];
+  };
+}
+```
+
 ### `fetchPackwizModpack`
 
 [Source](./pkgs/tools/fetchPackwizModpack)
