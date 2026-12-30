@@ -17,12 +17,9 @@
 }:
 let
   inherit (lib)
-    attrValues
-    concatLists
     concatStringsSep
     elemAt
     map
-    mapAttrs
     splitString
     ;
   specifierPath =
@@ -116,9 +113,9 @@ stdenvNoCC.mkDerivation rec {
   };
 
   meta = with lib; {
-    description = "Minecraft Server";
-    homepage = "https://minecraft.net";
-    license = licenses.unfreeRedistributable;
+    description = "A modding API for Minecraft: Java Edition, based on Forge";
+    homepage = "https://neoforged.net";
+    license = licenses.lgpl21;
     platforms = platforms.unix;
     maintainers = with maintainers; [ infinidoge ];
     mainProgram = "minecraft-server";
