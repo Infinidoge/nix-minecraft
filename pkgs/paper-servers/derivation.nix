@@ -32,6 +32,7 @@ stdenvNoCC.mkDerivation {
   dontUnpack = true;
 
   passthru = {
+    java = jre;
     updateScript = ./update.py;
     # If you plan on running paper without internet, be sure to link this jar
     # to `cache/mojang_{version}.jar`.

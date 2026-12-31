@@ -110,6 +110,7 @@ stdenvNoCC.mkDerivation rec {
 
   passthru = {
     inherit repository installer installer-unwrapped;
+    java = jre_headless;
     updateScript = ./update.py;
     gameVersion = gameVersion.version;
     loaderVersion = build.version;
