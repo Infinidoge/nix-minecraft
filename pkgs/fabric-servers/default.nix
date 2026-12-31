@@ -14,12 +14,16 @@ let
 
   mkServer =
     gameVersion:
-    (mkTextileServer {
+    let
+      vanilla-server = vanillaServers."vanilla-${escapeVersion gameVersion}";
+    in
+    mkTextileServer {
       loaderVersion = latestLoaderVersion;
       loaderDrv = ./loader.nix;
-      minecraft-server = vanillaServers."vanilla-${escapeVersion gameVersion}";
+      minecraft-server = vanilla-server;
+      jre_headless = vanilla-server.java;
       extraJavaArgs = "-Dlog4j.configurationFile=${./log4j.xml}";
-    });
+    };
 
   gameVersions = lib.attrNames game_locks;
   latestGameVersion = latestVersion game_locks;
