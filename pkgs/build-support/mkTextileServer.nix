@@ -8,7 +8,7 @@
   loaderDrv,
   loader ? (
     callPackage loaderDrv {
-      inherit loaderVersion;
+      inherit loaderVersion jre_headless;
       gameVersion = minecraft-server.version;
     }
   ),

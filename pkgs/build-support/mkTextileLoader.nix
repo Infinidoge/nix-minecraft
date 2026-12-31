@@ -31,7 +31,8 @@ stdenvNoCC.mkDerivation {
   pname = "${loaderName}-server-launch";
   version = "${loaderVersion}-${gameVersion}";
 
-  nativeBuildInputs = [ jre_headless ];
+  # Resolve .out so `jar` is present when runtime uses a JRE-only output (e.g. jdk8.jre)
+  nativeBuildInputs = [ (jre_headless.out or jre_headless) ];
 
   buildPhase = ''
     ${lib.optionalString (mainClass != "") ''
@@ -44,6 +45,7 @@ stdenvNoCC.mkDerivation {
   installPhase = ''
     rm env-vars
 
+    mkdir -p $out/lib/minecraft
     jar cmvf ${manifest} $out/lib/minecraft/launch.jar .
 
     # Ensure Nix knows we depend on files listed in our class path.
