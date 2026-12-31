@@ -1,26 +1,26 @@
 {
   lib,
   jdk8,
-  jdk11,
-  jdk17,
-  jdk21,
-  jdk25,
+  jdk11_headless,
+  jdk17_headless,
+  jdk21_headless,
+  jdk25_headless,
 }:
 let
   inherit (lib)
     versionOlder
     ;
 
-  getMajorVersion = jdk: lib.toInt (lib.head (lib.splitString "." jdk.version));
+  getMajorVersion = jdk: lib.toInt (lib.head (builtins.match "([0-9]+).*" jdk.version));
+  # OpenJDK 8 headless omits libawt needed for server-icon.png
+  jre8 = jdk8.jre or jdk8;
 in
 rec {
-  inherit
-    jdk8
-    jdk11
-    jdk17
-    jdk21
-    jdk25
-    ;
+  jdk8 = jre8;
+  jdk11 = jdk11_headless;
+  jdk17 = jdk17_headless;
+  jdk21 = jdk21_headless;
+  jdk25 = jdk25_headless;
 
   latest = jdk25;
 
@@ -61,6 +61,18 @@ rec {
     else if versionOlder minecraftVersion "1.20" then
       jdk17
     else if versionOlder minecraftVersion "26.1" then
+      jdk21
+    else
+      jdk25;
+
+  # https://docs.papermc.io/velocity/getting-started
+  getVelocityRecommended =
+    velocityVersion:
+    if versionOlder velocityVersion "3.0" then
+      jdk11
+    else if versionOlder velocityVersion "3.3" then
+      jdk17
+    else if versionOlder velocityVersion "4.0" then
       jdk21
     else
       jdk25;
