@@ -2836,6 +2836,13 @@
       "channel": "BETA"
     }
   },
+  "4.4.2": {
+    "1": {
+      "url": "https://fill-data.papermc.io/v1/objects/14b79bd5d7fb75217d5933ba5582e41b4dcaf67a16e428c6969970430a214b7d/velocity-4.4.2-1.jar",
+      "sha256": "14b79bd5d7fb75217d5933ba5582e41b4dcaf67a16e428c6969970430a214b7d",
+      "channel": "STABLE"
+    }
+  },
   "4.4.2-SNAPSHOT": {
     "1": {
       "url": "https://fill-data.papermc.io/v1/objects/5c06a5b994dd9aa3f443421d584b415027144e6fa06693ce941b11113392f661/velocity-4.4.2-SNAPSHOT-1.jar",
@@ -2850,6 +2857,11 @@
     "3": {
       "url": "https://fill-data.papermc.io/v1/objects/7d66f450ad52088eebbe7405fcba2e20dfddd4abf614eb9219b8885ea89c37aa/velocity-4.4.2-SNAPSHOT-3.jar",
       "sha256": "7d66f450ad52088eebbe7405fcba2e20dfddd4abf614eb9219b8885ea89c37aa",
+      "channel": "BETA"
+    },
+    "4": {
+      "url": "https://fill-data.papermc.io/v1/objects/540bdf1832790bbaa475f37c29a8d1279495e126c7e1fadca0c871f4f33828a8/velocity-4.4.2-SNAPSHOT-4.jar",
+      "sha256": "540bdf1832790bbaa475f37c29a8d1279495e126c7e1fadca0c871f4f33828a8",
       "channel": "BETA"
     }
   }
