@@ -1,6 +1,7 @@
 {
   lib,
   mkTextileLoader,
+  jre_headless,
   loaderVersion,
   gameVersion,
 }:
@@ -10,7 +11,7 @@ let
 in
 mkTextileLoader {
   loaderName = "quilt";
-  inherit loaderVersion gameVersion;
+  inherit loaderVersion gameVersion jre_headless;
   serverLaunch = "org.quiltmc.loader.impl.launch.server.QuiltServerLauncher";
   inherit (loader_lock) mainClass;
   libraries = loader_lock.libraries ++ game_lock.libraries;

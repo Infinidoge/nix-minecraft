@@ -8,20 +8,24 @@
   loaderDrv,
   loader ? (
     callPackage loaderDrv {
-      inherit loaderVersion;
+      inherit loaderVersion jre_headless;
       gameVersion = minecraft-server.version;
     }
   ),
   extraJavaArgs ? "",
   extraMinecraftArgs ? "",
 }:
-(writeShellScriptBin "minecraft-server" "exec ${lib.getExe jre_headless} -D${loader.propertyPrefix}.gameJarPath=${minecraft-server}/lib/minecraft/server.jar ${extraJavaArgs} $@ -jar ${loader}/lib/minecraft/launch.jar nogui ${extraMinecraftArgs}")
-// rec {
+let
   pname = "minecraft-server";
   version = "${minecraft-server.version}-${loader.loaderName}-${loader.loaderVersion}";
-  name = "${pname}-${version}";
-
   passthru = {
     inherit loader;
+    java = jre_headless;
   };
+in
+(writeShellScriptBin "minecraft-server" "exec ${lib.getExe jre_headless} -D${loader.propertyPrefix}.gameJarPath=${minecraft-server}/lib/minecraft/server.jar ${extraJavaArgs} $@ -jar ${loader}/lib/minecraft/launch.jar nogui ${extraMinecraftArgs}")
+// passthru
+// {
+  inherit pname version passthru;
+  name = "${pname}-${version}";
 }
